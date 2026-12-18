@@ -4,9 +4,10 @@
 
 A thin line of red makeup turns up at one corner of Ureal’s mouth. His jaw is clenched. Alone in a rehearsal room, he dances through the light from a half-open door.
 
-[![Ureal in the rehearsal room](Stills/After-the-Fight.jpg)](Motion/After-the-Fight.mp4)
+[![Ureal dancing in the rehearsal room](Stills/After-the-Fight-Dance.jpg)](Motion/After-the-Fight-Dance.mp4)
 
-- [Vertical dance film with the fight verse from Drama Queen · 8 seconds](Motion/After-the-Fight.mp4)
+- [Full-body dance take with the fight verse from Drama Queen · 6 seconds](Motion/After-the-Fight-Dance.mp4)
+- [Portrait cut · 8 seconds](Motion/After-the-Fight.mp4) · [Portrait still](Stills/After-the-Fight.jpg)
 - [Dance loop · GIF](Motion/After-the-Fight.gif)
 - [Offline gallery](index.html)
 
