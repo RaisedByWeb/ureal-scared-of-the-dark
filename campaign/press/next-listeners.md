@@ -14,11 +14,11 @@ Cloudy On The Other Side interviews independent pop artists and has featured Can
 >
 > The Ureal campaign team
 
-**Form materials.** Attach the [one-page press sheet](Ureal-Fight-press-sheet.pdf). Use [the album website](https://itsureal.com/album/) and [Ureal’s Instagram](https://www.instagram.com/urealmusichq/) for the website and social fields. The pitch is a draft. No outreach or placement is recorded here.
+**Form materials.** Attach the [one-page press sheet](Ureal-Fight-press-sheet.pdf). Use [the album website](https://itsureal.com/album/) and [Ureal’s Instagram](https://www.instagram.com/urealmusichq/) for the website and social fields. Submitted on 18 December 2026 with the press sheet and direct Spotify track link. The form displayed a submission confirmation from the Claudia eRecords team. An editorial response and interview placement are pending.
 
 ## Second route for “Accelerate”
 
-Alberta Radio’s free rotation accepts original music made with or without AI and considers tracks for its weekday *Drive at 5* showcase. Lead with the rhythmic refrain of [“Accelerate” on Spotify](https://open.spotify.com/track/6Ti46siD5lMQ9CWEW9jGKZ). Its submission instructions ask for a WAV or 320 kbps MP3, track credits, and the role of AI. Before sending a full track, obtain the artist’s release-specific credits and authorization for radio submission. The fee-based spotlight is a separate offer. [Radio submission instructions](https://www.albertaradio.ca/post/ai-music-submissions-alberta-radio)
+Alberta Radio’s free rotation accepts original music made with or without AI and considers tracks for its weekday *Drive at 5* showcase. Lead with the rhythmic refrain of [“Accelerate” on Spotify](https://open.spotify.com/track/6Ti46siD5lMQ9CWEW9jGKZ). Its submission instructions ask for a WAV or 320 kbps MP3, track credits, and the role of AI. Uriel Aharoni confirms full songwriting credit across the album. For “Accelerate” he confirmed AI-assisted production and a lead vocal synthesized from his own singing voice. With his authorization, the team sent the full 2:53 recording as a 320 kbps MP3 to the station on 18 December 2026 for free rotation and consideration for Drive at 5. Gmail shows the message as sent with the audio attached. Airplay and a response are pending. [Radio submission instructions](https://www.albertaradio.ca/post/ai-music-submissions-alberta-radio)
 
 ## See whether the introduction worked
 
