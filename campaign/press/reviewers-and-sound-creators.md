@@ -1,5 +1,15 @@
 # Editorial and creator outreach for Scared of the Dark
 
+## Imaginary Lover · queer music and culture · 18 December 2026
+
+| Destination | What we pitched | Evidence |
+| --- | --- | --- |
+| [Get In Her Ears](https://getinherears.com/contact-info-about-us/) | The song for a feature or the Soho Radio show, with the Moonwater campaign still and direct listening links | Sent to the features editor. An automatic reply acknowledged the email. Editorial decision pending. |
+| [Queerty](https://www.queerty.com/contact-us/) | The songwriter’s account of playing the song to the friend it was about, and the interactive Undertow film | Gmail recorded the individual pitch in Sent. |
+| [Pride FM](https://prideradio.nl/submit-songs/) | The public Undertow music Short from the artist’s YouTube channel | The music-video form confirmed submission. Selection pending. |
+
+The artist also [invited viewers under the Short](https://www.youtube.com/watch?v=5cV70iyRZng&lc=Ugz2xg2wxu7Az_NXSHx4AaABAg) to choose a dance, a whisper or a kiss as the opening shot and [dedicate the film](https://itsureal.com/undertow/). This comment came from the artist account. Spend for this round was $0.
+
 ## Music technology, radio and social releases · 18 December 2026
 
 | Destination | Material | Evidence |
