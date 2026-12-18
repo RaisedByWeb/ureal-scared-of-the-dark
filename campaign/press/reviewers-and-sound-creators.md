@@ -11,6 +11,14 @@
 
 Ureal also contacted 20 TikTok creators through their business contacts or Instagram to ask about making a video with a track. Their TikTok accounts showed 27,000 to 17.1 million followers. Creator replies, editorial selections and bookings are pending. Campaign spend for this round was $0. The earlier Cloudy and Alberta Radio submissions are tracked separately.
 
+## Expanded outreach · 18 December 2026
+
+Ureal approached 41 additional individuals, groups, agencies and editorial outlets. Gmail recorded 37 individual emails as sent and one later bounced. Three forms acknowledged submissions and one additional duo was contacted through the artist’s Instagram. The duo’s unconfirmed website inquiry is counted together with its Instagram message. The round cost $0. The last inbox check that evening showed no personal reply or quoted fee.
+
+The [open invitation for creators](https://github.com/RaisedByWeb/ureal-scared-of-the-dark/issues/15) includes three time-coded hooks on YouTube, direct streaming links and a prompt a second dancer or singer can answer. Just Dance Studio, Empower Melbourne Shuffle, Beatbox International and Beatbox Community were sent the invitation to pass to interested collaborators. Measure new videos, replies, creator introductions and quoted fees separately. Introductions can be counted when a new creator actually responds.
+
+Ureal verified 24 TikTok follower counts for this round. Recent views were visible on 23 of those accounts. Among the profiles approached, [Berywam](https://www.tiktok.com/@berywambeatbox) had about 661,000 median views, [Kurt Hugo Schneider](https://www.tiktok.com/@kurtschneider) 166,000 and [Daniel Thrasher](https://www.tiktok.com/@danielthrasher) 129,000, across the ten most recent unpinned posts visible on each profile that evening.
+
 ## Danny and Boris · Hear Me Out · “Accelerate”
 
 They review AI music live on TikTok. The free queue accepts direct Spotify, Apple Music and YouTube links. Use the link to the whole song in the form. For the conversation on air, the first repeated hook begins around 0:43. [Show](https://sunogenie.com/home) · [Free submission](https://sunogenie.com/submit) · [Recording on Spotify](https://open.spotify.com/track/6Ti46siD5lMQ9CWEW9jGKZ) · [Listen from 0:43](https://www.youtube.com/watch?v=hVEYt_cQilg&t=43s)
