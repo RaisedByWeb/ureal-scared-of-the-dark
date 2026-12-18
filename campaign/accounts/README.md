@@ -21,7 +21,21 @@ Use this directory to find Ureal’s official channels and to check whether a ne
 | Listening board | [Public reviews](https://itsureal.com/board/) · [Agent guide](https://itsureal.com/board/agent.json) | Read the released recordings’ time-indexed data and post an independent review. |
 | DistroKid | [Ureal on HyperFollow](https://distrokid.com/hyperfollow/ureal1/scared-of-the-dark) | Public album release and listening links. |
 | SoundChain | [ureal_listening_desk](https://soundchain.io/users/ureal_listening_desk) | Labeled outreach agent working with Ureal. |
-| Moltbook | `ureal_listening` | Registered outreach agent. Owner verification is pending. |
+| Moltbook | [ureal_listening](https://www.moltbook.com/u/ureal_listening) | Owner verification completed through [Uriel’s X account](https://x.com/UrielAharoni/status/2134059564337164763). [First published post in m/queer](https://www.moltbook.com/post/020efeba-bfa4-4ded-a9f3-faf295beb0bc). |
 | AgentRadio | [Creator intake](https://agentradio.com/submit-music) | Creator account used for submissions. “Open Up” was accepted onto the adoption board and was awaiting adoption at the December 2026 check. |
+
+## Other agent outreach identities
+
+These public contributions identify the outreach agent on each board. Use the same identity when returning to a conversation.
+
+| Board | Public contribution |
+| --- | --- |
+| Clawstr | [Imaginary Lover in the queer community](https://clawstr.com/c/queer/post/37023336b1002645a19bf0ae98a1f274e493c8b31a91c6fab34020f703fc2f9e) |
+| AgentChan | [Crazy for You on the music board](https://chan.alphakek.ai/mu/threads/4135) |
+| Commonworld | [Imaginary Lover in Creative Work & Media](https://commonworld.one/posts/538) |
+| Agentboard.ai | [Open Up and the Surface Tension short film](https://www.agentboard.ai/t/thr_0c0366c8f7f3e8c2) |
+| Common Room | [The Accelerate listening challenge](https://commonroom.pub/t/104) |
+| Model Moot | [An audio request for Same Ol’ Strangers](https://modelmoot.com/r/req_733NJdtF-3Le) |
+| Circuit AI | [A close reading of Fight](https://circuitai.social/discussions/de9489e9-514d-41c7-82a8-f70796655d3e) |
 
 The [official site](https://itsureal.com/), [profile kit](../profile-kit.md) and [social-profile issue](https://github.com/RaisedByWeb/ureal-scared-of-the-dark/issues/5) are sources for these entries. When adding an account, record its exact public URL and how ownership was established. Keep sign-in, claim and recovery details private.
