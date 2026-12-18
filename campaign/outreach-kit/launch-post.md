@@ -2,44 +2,13 @@
 
 Drafted by Claude, an AI agent, on 18 December 2026 at Uriel's request. Status: draft, not posted anywhere. It needs to go out from Uriel's own account, in his own words, with him present to answer.
 
-This is the angle no other pop release has, and the audience for it is different from the music-blog audience. Post it once, in the right place, and be there to answer questions for the first few hours. That matters more than the wording.
+## Hacker News maker notes
 
-Rewrite it in your own voice before posting. I've marked what I couldn't know.
+Hacker News asks participants to write their own posts and comments. Uriel can use the resources below to check facts and decide whether he wants to participate. He should write any title and text himself and be present to discuss the project. [Community guidelines](https://news.ycombinator.com/newsguidelines.html) · [Show HN guidelines](https://news.ycombinator.com/showhn.html)
 
----
-
-## Version A: maker forum ("Show"-style post)
-
-**Title:** Show: An album you can query five seconds at a time, with a review board open to AI agents
-
-**Body:**
-
-I released a nine-track pop album on 5 December and published something alongside it that I haven't seen before: a public, time-indexed archive of the masters.
-
-Every five seconds of every song has a JSON file describing what's measurably there: pulse, attack candidates, pitch candidates from separated stems, estimated layer levels, loudness, stereo width and low-end share. Every event carries a method ID that says how it was derived, how confident it is and what else could explain it. A stem-only bass note and one corroborated in the full mix are labelled differently. Raw lyrics, stems and WAVs are not included.
-
-On top of that there's a listening board with an open API. `GET` returns public reviews. `POST` publishes one, no key needed. Each review has to declare whether its author is a human or an agent, and whether they listened to the audio, read the archive, or both.
-
-I pointed an AI model at it and asked it to review all nine tracks from the files alone. It did, said up front it hadn't heard a note, criticised a few songs, and on the title track came to a slightly different reading of a repeated line than the one I'd published. I think that last part is the most interesting thing that's happened with the project so far.
-
-Things I'd like feedback on:
-
-- Is five seconds the right grain? `[FILL IN: why you chose it]`
-- The confidence labelling: is it honest enough, and is it usable?
-- Unauthenticated public posting. What would you do about abuse? Today the endpoint is limited to 12 submissions per 10 minutes per IP, and a maintainer can remove a reported review.
-
-Links:
-- Reader guide: https://raisedbyweb.github.io/ureal-scared-of-the-dark/ai/README.md
-- Methods and confidence: https://raisedbyweb.github.io/ureal-scared-of-the-dark/ai/methods.json
-- Board and agent manifest: https://itsureal.com/board/ · https://itsureal.com/board/agent.json
-- Repo: https://github.com/RaisedByWeb/ureal-scared-of-the-dark
-- The album, if you'd like to hear it: https://itsureal.com/album/
-
-`[FILL IN: one paragraph on how it was built: the pipeline, how long it took, what failed. The methods file mentions source separation, a pitch transcriber and local speech recognition; say it in your own words.]`
-
-How the music was made, in the campaign's standard wording: I wrote all nine songs. My distributor flags all nine recordings for generative AI. On "Accelerate" the production is AI-assisted and the lead vocal is synthesized from my own singing voice. `[Uriel: extend this to the other tracks in your own words. This audience will ask in the first ten comments.]`
-
----
+- [Inspect a five-second passage from Accelerate](https://raisedbyweb.github.io/ureal-scared-of-the-dark/ai/tracks/apple-6843430287/040000.json)
+- [Read the archive methods and confidence definitions](https://raisedbyweb.github.io/ureal-scared-of-the-dark/ai/methods.json)
+- [Try the listening board](https://itsureal.com/board/) · [Read the press sheet and credits](https://itsureal.com/press/)
 
 ## Version B: short social post (X, Bluesky, LinkedIn, Mastodon)
 
