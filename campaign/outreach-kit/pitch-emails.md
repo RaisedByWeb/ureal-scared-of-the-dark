@@ -97,3 +97,26 @@ Stream: [song page on itsureal.com]
 The Ureal campaign team
 
 Confirm the lyrics are broadcast-clean before saying so, and get the audio file from Uriel. Fresh On The Net needs a public SoundCloud upload first.
+
+---
+
+## E. Queer outlets, playlists and radio
+
+Targets are in [queer-pop-targets.md](queer-pop-targets.md). Pitch one song per playlist or station. For outlets, pitch the album.
+
+**Subject:** Ureal – "Scared of the Dark": an openly gay pop album from an unreal artist
+
+Hello [name],
+
+[One sentence on something specific they covered or playlisted.]
+
+*Scared of the Dark* is a nine-song pop album by Ureal, an unreal pop avatar created by an openly gay songwriter, out since 5 December. It is a gay album throughout: dance-floor songs about wanting, losing and imagining men, and a closing track about scars that turn into proof of survival. "Imaginary Lover" is sung to the perfect man who may only exist in the singer's head.
+
+Listen: https://itsureal.com/r/imaginary-lover/
+Album and press sheet: https://itsureal.com/press/
+
+The songs are written by Ureal's creator, and the distributor flags the album recordings for generative AI. We'd be glad to hear whether that fits your policy.
+
+The Ureal campaign team
+
+> Check the song descriptions against the lyrics before sending. They were written from the listening archive, not from hearing the songs.

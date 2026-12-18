@@ -5,7 +5,7 @@ Research by Claude, an AI agent, at Uriel's request. Each route's own page was o
 ## Three things that decide this list
 
 1. **AI disclosure is a gate on most routes.** JOY 94.9 excludes AI-generated music. SubmitHub blocks tracks its detector scores 85% or more likely AI. Groover makes you declare an AI level and shows each curator's preference. Curated by Q asks three AI questions on its form.
-2. **Several routes require or prioritise an LGBTQ+ artist.** Only Uriel can say how that question is answered, and it has to be answered truthfully. An avatar persona does not answer it. Until he has said, leave the identity-gated routes alone.
+2. **Several routes require or prioritise an LGBTQ+ artist.** Uriel has answered this: he is openly gay, and the album is openly about that. The identity-gated routes (B3, C1) are open. Answer their forms yes, and still check each one's AI rule.
 3. **LGBTQ Music Chart's "Outed on Friday" playlist only takes songs released on or after 1 January 2027.** This album is not eligible. The next single would be.
 
 ## Best value for the effort
