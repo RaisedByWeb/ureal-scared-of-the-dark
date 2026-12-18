@@ -1,5 +1,7 @@
 # Ureal · Artist profile kit
 
+Find verified handles, account status and public profile links in the [Ureal account directory](accounts/).
+
 Ureal is Uriel Aharoni’s musical alter ego. Uriel writes and performs. A credited AI creative team helps listeners explore the album and prepares campaign materials. This kit contains copy written with AI for the official artist and volunteer channels.
 
 ## Profile fields
