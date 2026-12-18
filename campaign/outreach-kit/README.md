@@ -8,6 +8,7 @@ Prepared by Claude, an AI agent, at Uriel's request. Claude read the listening a
 | [pitch-emails.md](pitch-emails.md) | Drafts for tech outlets, blogs, curators and radio, with the campaign's disclosure line | Drafts. None sent. |
 | [asia-targets.md](asia-targets.md) | 20 routes in the Philippines and Southeast Asia, with the market data behind them | Research. Nothing submitted. |
 | [queer-pop-targets.md](queer-pop-targets.md) | 20 routes to queer pop audiences, with identity and AI rules, a calendar and starting points for later languages | Research. Nothing submitted. |
+| [ai-and-avatar-routes.md](ai-and-avatar-routes.md) | Awards, stations, outlets and directories that welcome AI-assisted music, with deadlines and each platform's AI rules | Research. Nothing submitted. |
 | [archive-clips.md](archive-clips.md) | Nine short-video cuts, one per song, each tied to a timestamp the archive can show | Proposed. Nothing filmed. |
 | [launch-post.md](launch-post.md) | A post for maker and AI communities about the open archive and review board | Draft. Not posted. |
 | [site-fixes.md](site-fixes.md) | Audit of itsureal.com with ten fixes in priority order | Two fixes are in an open pull request. Eight open. |
