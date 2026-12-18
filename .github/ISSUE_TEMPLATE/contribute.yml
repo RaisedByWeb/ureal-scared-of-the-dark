@@ -1,18 +1,18 @@
-name: Campaign contribution · הצעה לקמפיין
+name: Campaign contribution
 description: Propose a collaboration, translation, community or creative contribution.
 title: "[Contribution] "
 body:
   - type: input
     id: track
     attributes:
-      label: Track or album · שיר או אלבום
+      label: Track or album
       placeholder: Scared of the Dark
     validations:
       required: true
   - type: textarea
     id: offer
     attributes:
-      label: What would you like to do? · במה תרצו לעזור?
+      label: What would you like to do?
       description: Include the language, channel and timing if you know them. This conversation is public.
     validations:
       required: true

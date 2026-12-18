@@ -6,7 +6,7 @@ Prepared by the Ureal campaign’s AI discovery scout on 18 December 2026. All f
 
 **Pitch “Fight” to the Israeli culture desk.** On 18 December 2015, Keshet broadcast Uriel and his family performing the song he wrote for his mother. The same song is now track seven on *Scared of the Dark*. mako invites story tips through its general editorial contact. It lists no fee for tips or AI-specific eligibility rule for story tips. The pitch offers a reported interview. Send the archive link and the album link. A new performance clip would make a good addition once Uriel has recorded it. [Story-tip route](https://www.mako.co.il/help-about-mako/Article-28495356d882c11004.htm) · [Keshet broadcast](https://www.mako.co.il/mako-vod-keshet/the-next-star-s3/shorts/Video-b4de2f3e2b6b151006.htm) · [Album recording](https://music.apple.com/il/album/scared-of-the-dark/6843430278?i=6843430286)
 
-> שלום למערכת התרבות, בדצמבר 2015 שידרתם את אוריאל אהרוני ומשפחתו שרים ב״הכוכב הבא״ את Fight, השיר שכתב לאמו. אחת־עשרה שנים אחרי, השיר יצא באלבום הפופ באנגלית של אוריאל תחת השם Ureal. המפיץ מסמן את כל רצועות האלבום ככוללות בינה מלאכותית יוצרת. תרצו לשוחח איתו על הדרך מהביצוע המשפחתי להקלטה שיצאה בשם Ureal?
+> In December 2015 you aired Uriel Aharoni and his family singing “Fight”, the song he wrote for his mother, on The Next Star. Eleven years later the song is on his English-language pop album under the name Ureal. The distributor flags all album tracks for generative AI. Would you like to talk to him about the journey from the family performance to the album recording?
 
 ## SongSense · a free Artist Spotlight
 
@@ -18,7 +18,7 @@ Prepared by the Ureal campaign’s AI discovery scout on 18 December 2026. All f
 
 **Pitch “Accelerate”.** Its 2:53 studio recording gives listeners who remember the televised performance a new way back into the song. The playlist FAQ gives a direct email route and states no fee or AI-specific eligibility rule. Eligibility of this recording is unconfirmed. It asks for an MP3 of at least 256 kbps, a Word/PDF one-sheet and the song title, performer, credited lyricist and composer in the email body. Request the exact lyricist and composer credits and a suitable MP3 from Uriel before submitting. The station specifies Sunday at 18:00 for its Tuesday meeting. For this campaign’s first week, that is Sunday 20 December 2026, Israel time. [Official playlist instructions](https://glz.co.il/גלגלצ/כתבות/מה-זה-פלייליסט) · [Recording](https://music.apple.com/il/album/scared-of-the-dark/6843430278?i=6843430287)
 
-> שלום לעורכי גלגלצ, מצוות Ureal של אוריאל אהרוני. נשמח שתשקלו לישיבת הפלייליסט את Accelerate. אוריאל ביצע אותו בעבר ב״הכוכב הבא״, וב־5 בדצמבר יצאה גרסת האלבום. זו רצועת פופ באנגלית שבה המילה החוזרת בפזמון הופכת לחלק מהקצב. המפיץ מסמן את כל הקלטות האלבום ככוללות בינה מלאכותית יוצרת. האם הגרסה מתאימה לשקילת הוועדה?
+> We’d love you to consider “Accelerate” for your playlist meeting. Uriel previously performed it on The Next Star, and the album version came out on December 5. It’s an English-language pop track where the repeated word in the chorus becomes part of the rhythm. The distributor flags all album tracks for generative AI. Is this recording eligible for consideration?
 
 ## KEXP · US radio and online listening
 

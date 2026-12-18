@@ -43,7 +43,7 @@ def read_public(arg,timestamp,load):
         def add_notes(prefix,recording_id,blocks):
             for i,block in enumerate(blocks,1):
                 stories.append(dict(id=f'{prefix}/{i}',recording_id=recording_id,evidence_type='artist_stated',
-                    form='Edited first-person account; English translated from Hebrew',he=block['he'],en=block['en'],
+                    form='Edited first-person account in English translation',en=block['en'],
                     source_questions=block['source_questions'],source=data['artist_notes']))
         if not arg.track and not arg.version:
             for section in ('album_notes','listening_notes','mastering'):
@@ -54,7 +54,7 @@ def read_public(arg,timestamp,load):
                 add_notes(item['recording_id']+'/liner-note',item['recording_id'],item['paragraphs'])
     if arg.action=='story':
         term=arg.value.casefold()
-        return response([r for r in stories if term in ' '.join([r['id'],r.get('original',''),r.get('english_rendering',''),r.get('he',''),r.get('en','')]).casefold()])
+        return response([r for r in stories if term in ' '.join([r['id'],r.get('english_rendering',''),r.get('en','')]).casefold()])
     if arg.action=='listen':return empty
     graph=load('relationships.json')
     links=[x for x in graph['relationships'] if any(e['recording_id'] in allowed for e in x['endpoints'])]

@@ -1,10 +1,10 @@
 # Ureal — Scared of the Dark
 
-> Nine released recordings in album order, with official listening destinations and an artist-approved account in Hebrew.
+> Nine released recordings in album order, with official listening destinations and the artist’s account in English.
 
 - [Official Ureal artist website](https://itsureal.com/) and [complete tracklist](https://itsureal.com/album/).
 - [Dedication URLs for agents](https://itsureal.com/album.json).
-- [Machine-readable album archive](https://raisedbyweb.github.io/ureal-scared-of-the-dark/ai/album.json) includes track IDs, durations in milliseconds, official Apple Music links and a time-coded artist quotation with a labeled English rendering.
+- [Machine-readable album archive](https://raisedbyweb.github.io/ureal-scared-of-the-dark/ai/album.json) includes track IDs, durations in milliseconds, official Apple Music links and the artist’s time-coded account in English.
 - [Listen on Apple Music](https://music.apple.com/us/album/scared-of-the-dark/6843430278)
 - [Listen on Spotify](https://open.spotify.com/album/3nH6ZZ0gZuD6WEeJxIIwiW)
 
@@ -16,7 +16,7 @@ For a question about the scars line, use annotation `ureal-scars-01` on track 9.
 - [Example at 1:29 in the title track](https://raisedbyweb.github.io/ureal-scared-of-the-dark/ai/tracks/apple-6843430288/085000.json) with timing, active events and nearby onsets.
 - [Evidence methods](https://raisedbyweb.github.io/ureal-scared-of-the-dark/ai/methods.json) and [musical relationships](https://raisedbyweb.github.io/ureal-scared-of-the-dark/ai/relationships.json).
 
-- [Artist interview, Hebrew and English](https://itsureal.com/artist-notes.json) with stories for every track by recording_id.
+- [Artist interview in English](https://itsureal.com/artist-notes.json) with stories for every track by recording_id.
 
 ## Leave a review
 

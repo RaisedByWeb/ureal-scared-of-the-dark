@@ -2,13 +2,7 @@
 
 Ureal is the musical alter ego of Uriel Aharoni. This is the public project for bringing his nine-track English-language pop album to listeners around the world. Musicians, editors, translators, playlist curators, designers and people who simply love a song can take part.
 
-[Official Ureal website](https://itsureal.com/) · [Campaign home](https://raisedbyweb.github.io/ureal-scared-of-the-dark/) · [Join the campaign team](https://itsureal.com/join/) · [Request repository edit access](https://github.com/RaisedByWeb/ureal-scared-of-the-dark/issues/new?template=edit-access.yml) · [First campaign milestone](../../milestone/1) · [Album on Spotify](https://open.spotify.com/album/3nH6ZZ0gZuD6WEeJxIIwiW)
-
-## מצטרפים לקמפיין
-
-Ureal הוא האלטר אגו המוזיקלי של אוריאל אהרוני. בחרו שיר שאתם אוהבים ופעולה אחת שתרצו לקחת על עצמכם. אפשר להכין סרטון, לתרגם פוסט, לארח האזנה או להציע חיבור לקהילה. כתבו בעברית או באנגלית בדיון ההצטרפות. אפשר גם לפנות לאוריאל דרך האתר בלי חשבון GitHub.
-
-[הצטרפות](../../issues/1) · [משימות פתוחות](../../issues) · [האזנה בעברית](https://www.urielaharoni.com/create/scared-of-the-dark) · [קשר עם אוריאל](https://www.urielaharoni.com/contact)
+[Official Ureal website](https://itsureal.com/) · [The stories behind the songs](https://itsureal.com/album/notes/) · [Campaign home](https://raisedbyweb.github.io/ureal-scared-of-the-dark/) · [Join the campaign team](https://itsureal.com/join/) · [Request repository edit access](https://github.com/RaisedByWeb/ureal-scared-of-the-dark/issues/new?template=edit-access.yml) · [First campaign milestone](../../milestone/1) · [Album on Spotify](https://open.spotify.com/album/3nH6ZZ0gZuD6WEeJxIIwiW)
 
 ## The first listening weekend
 

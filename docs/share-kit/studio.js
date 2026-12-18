@@ -2,31 +2,11 @@ const tracks = ['Same Ol’ Strangers', 'Imaginary Lover', 'Resurrected', 'Open 
 const get = id => document.getElementById(id);
 const canvas = get('poster'), track = get('track'), size = get('size'), save = get('save');
 const ctx = canvas.getContext('2d'), avatar = new Image();
-let hebrew = false;
-let artworkFailed = false;
 function showArtworkError() {
-  get('status').textContent = hebrew
-    ? 'הטעינה של תמונת האמן נכשלה. רעננו את העמוד ונסו שוב.'
-    : 'The artist artwork could not load. Refresh the page to try again.';
+  get('status').textContent = 'The artist artwork could not load. Refresh the page to try again.';
 }
 for (const title of tracks) track.add(new Option(title, title));
 track.value = tracks[8];
-function setLanguage() {
-  document.documentElement.lang = hebrew ? 'he' : 'en';
-  document.body.dir = hebrew ? 'rtl' : 'ltr';
-  get('lang').textContent = hebrew ? 'English' : 'עברית';
-  get('lang').lang = hebrew ? 'en' : 'he';
-  get('heading').textContent = hebrew ? 'כרטיס שיתוף לשיר' : 'Social card studio';
-  get('intro').textContent = hebrew ? 'בחרו שיר מתוך Scared of the Dark והורידו תמונה לפוסט או לסטורי.' : 'Make a post or story for your favourite track from Scared of the Dark.';
-  get('track-label').textContent = hebrew ? 'שיר' : 'Track';
-  get('size-label').textContent = hebrew ? 'פורמט' : 'Format';
-  size.options[0].textContent = hebrew ? 'ריבוע · 1080 × 1080' : 'Square · 1080 × 1080';
-  size.options[1].textContent = hebrew ? 'סטורי · 1080 × 1920' : 'Story · 1080 × 1920';
-  save.textContent = hebrew ? 'הורדת PNG' : 'Download PNG';
-  canvas.setAttribute('aria-label', hebrew ? 'תצוגה מקדימה של כרטיס השיתוף' : 'Preview of your Ureal social card');
-  get('status').textContent = '';
-  if (artworkFailed) showArtworkError();
-}
 function draw() {
   const w = canvas.width, h = canvas.height = Number(size.value);
   ctx.direction = 'ltr';
@@ -52,19 +32,18 @@ function draw() {
 }
 function download(){
   canvas.toBlob(blob=>{
-    if(!blob){get('status').textContent=hebrew?'הייצוא נכשל. נסו שוב.':'Export failed. Please try again.';return;}
+    if(!blob){get('status').textContent='Export failed. Please try again.';return;}
     const url=URL.createObjectURL(blob), a=document.createElement('a');
     a.href=url;a.download='ureal-'+track.value.toLowerCase().replace(/[^a-z0-9]+/g,'-')+'-'+size.value+'.png';a.click();
     setTimeout(()=>URL.revokeObjectURL(url),5000);
-    get('status').textContent=hebrew?'הכרטיס מוכן להורדה.':'Your card is ready to download.';
+    get('status').textContent='Your card is ready to download.';
   },'image/png');
 }
 avatar.onload = draw;
 avatar.onerror = () => {
-  artworkFailed = true;
   draw();
   showArtworkError();
 };
 avatar.src = '../assets/ureal-avatar.webp';
-track.onchange=draw;size.onchange=draw;save.onclick=download;get('lang').onclick=()=>{hebrew=!hebrew;setLanguage();};
-setLanguage();draw();
+track.onchange=draw;size.onchange=draw;save.onclick=download;
+draw();
