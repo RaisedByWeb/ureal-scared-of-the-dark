@@ -1,0 +1,62 @@
+{
+  "artist": "Ureal",
+  "album": "Scared of the Dark",
+  "release_date": "2026-12-05",
+  "album_track_count": 9,
+  "spotify": "https://open.spotify.com/album/3nH6ZZ0gZuD6WEeJxIIwiW",
+  "apple_music": "https://music.apple.com/us/album/scared-of-the-dark/6843430278",
+  "project": "Fictional supernatural pop persona. Ureal appears in the light left under a door for someone else.",
+  "campaign": "https://github.com/RaisedByWeb/ureal-scared-of-the-dark/issues/1",
+  "preview_credit": "Song previews provided courtesy of Apple Music.",
+  "artwork_credit": "Original AI-assisted campaign artwork for Ureal.",
+  "rooms": [
+    {
+      "slug": "scared-of-the-dark",
+      "title": "Scared of the Dark",
+      "album_track": 9,
+      "duration_seconds": 157,
+      "dedication": "For someone still awake.",
+      "room_note": "A light for the hours that belong to nobody else.",
+      "apple_music": "https://music.apple.com/us/album/scared-of-the-dark/6843430278?i=6843430288",
+      "spotify": "https://open.spotify.com/track/0J1e6YK6FFqUARXdtH07ao",
+      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c9/e5/d2/c9e5d22a-acdd-5b1f-12a0-54fa4ed0e1a7/mzaf_1168686446661212832.plus.aac.p.m4a",
+      "room": "https://raisedbyweb.github.io/ureal-scared-of-the-dark/lights/r/scared-of-the-dark/",
+      "share_url": "https://raisedbyweb.github.io/ureal-scared-of-the-dark/lights/r/scared-of-the-dark/?via=light",
+      "story_card": "https://raisedbyweb.github.io/ureal-scared-of-the-dark/lights/assets/scared-of-the-dark-story.png",
+      "recording_id": "apple-6843430288",
+      "listening_evidence": "https://raisedbyweb.github.io/ureal-scared-of-the-dark/ai/tracks/apple-6843430288/index.json"
+    },
+    {
+      "slug": "fight",
+      "title": "Fight",
+      "album_track": 7,
+      "duration_seconds": 208,
+      "dedication": "For someone who needs courage.",
+      "room_note": "A light to stay beside you through the hard part.",
+      "apple_music": "https://music.apple.com/us/album/fight/6843430278?i=6843430286",
+      "spotify": "https://open.spotify.com/track/1abPXWJ3vxjpblnjD7mFmu",
+      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/8e/99/4c/8e994ceb-66b7-0ee3-1948-573216d33365/mzaf_15480402558631063073.plus.aac.p.m4a",
+      "room": "https://raisedbyweb.github.io/ureal-scared-of-the-dark/lights/r/fight/",
+      "share_url": "https://raisedbyweb.github.io/ureal-scared-of-the-dark/lights/r/fight/?via=light",
+      "story_card": "https://raisedbyweb.github.io/ureal-scared-of-the-dark/lights/assets/fight-story.png",
+      "recording_id": "apple-6843430286",
+      "listening_evidence": "https://raisedbyweb.github.io/ureal-scared-of-the-dark/ai/tracks/apple-6843430286/index.json"
+    },
+    {
+      "slug": "accelerate",
+      "title": "Accelerate",
+      "album_track": 8,
+      "duration_seconds": 173,
+      "dedication": "For someone ready to move.",
+      "room_note": "A light for the moment just before you go.",
+      "apple_music": "https://music.apple.com/us/album/accelerate/6843430278?i=6843430287",
+      "spotify": "https://open.spotify.com/track/6Ti46siD5lMQ9CWEW9jGKZ",
+      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/7b/1f/1b/7b1f1b9d-ff04-869f-1074-2f6caa68b37b/mzaf_3600933333927505984.plus.aac.p.m4a",
+      "room": "https://raisedbyweb.github.io/ureal-scared-of-the-dark/lights/r/accelerate/",
+      "share_url": "https://raisedbyweb.github.io/ureal-scared-of-the-dark/lights/r/accelerate/?via=light",
+      "story_card": "https://raisedbyweb.github.io/ureal-scared-of-the-dark/lights/assets/accelerate-story.png",
+      "recording_id": "apple-6843430287",
+      "listening_evidence": "https://raisedbyweb.github.io/ureal-scared-of-the-dark/ai/tracks/apple-6843430287/index.json"
+    }
+  ]
+}
