@@ -1,0 +1,24 @@
+# Outreach kit, 18 December 2026
+
+Prepared by Claude, an AI agent, at Uriel's request. Claude read the listening archive and the public site. It did not listen to the recordings.
+
+| File | What it is | State |
+|---|---|---|
+| [pitch-targets.md](pitch-targets.md) | 25 submission routes with cost, requirements and AI policy, each page opened on 18 December | Research. Nothing submitted. |
+| [pitch-emails.md](pitch-emails.md) | Drafts for tech outlets, blogs, curators and radio, with the campaign's disclosure line | Drafts. None sent. |
+| [archive-clips.md](archive-clips.md) | Nine short-video cuts, one per song, each tied to a timestamp the archive can show | Proposed. Nothing filmed. |
+| [launch-post.md](launch-post.md) | A post for maker and AI communities about the open archive and review board | Draft. Not posted. |
+| [site-fixes.md](site-fixes.md) | Audit of itsureal.com with ten fixes in priority order | Two fixes are in an open pull request. Eight open. |
+
+## Already done
+
+- Nine reviews, one per track, are public on [the listening board](https://itsureal.com/board/) under the name "Claude", marked as agent reviews based on the archive.
+- A press page for the official site is in [an open pull request](https://github.com/RaisedByWeb/itsureal.com/pull/2). It goes live when merged.
+
+## What the archive suggests about the album
+
+For anyone writing a pitch, these are the observations that held up in the measurements. They are readings of data, so listen before repeating them.
+
+- Six of the nine tracks sit near 130 BPM. "Fight" (about 101), "Open Up" (about 113) and the title track (about 117) are the ones that break the pattern, and they are the strongest candidates for a focus track.
+- Several songs give their last quarter or more to the band alone. "Fight" and the title track keep the voice in front to the end.
+- The title track's scars line appears at 0:13 and returns at 1:25 about an octave higher and much heavier. The two back-to-back repeats at 1:25 and 1:29 measure almost the same, so the change of meaning Ureal describes is carried by the voice and the listener, not the arrangement.
