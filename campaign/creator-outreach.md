@@ -12,7 +12,7 @@ Claim one ID in [issue #4](https://github.com/RaisedByWeb/ureal-scared-of-the-da
 |---|---|---|---|---|
 | 01 | Uriel and a volunteer host | Existing listeners · no fee | Fight | Test the story privately with five people |
 | 02 | [dazelyrics](https://groover.co/en/influencer/profile/0.dazelyrics/) | TikTok 87.8k | Fight | Offer a lyric clip |
-| 03 | [Don VG](https://groover.co/en/influencer/profile/0.don-vg/) | TikTok 83.1k, Instagram 17.4k* | Fight | Offer the family story in Spanish |
+| 03 | [Don VG](https://groover.co/en/influencer/profile/0.don-vg/) | TikTok 83.1k, Instagram 17.4k* | Fight | Hold for fit |
 | 04 | [Gretta Aguilar](https://groover.co/en/influencer/profile/0.gretta-aguilar/) | TikTok 98.2k, Instagram 28.8k | Accelerate | Test the hook with a DJ |
 | 05 | Two volunteer dancers | Community collaboration · no submission fee | Same Ol’ Strangers | Film a two-room reply |
 | 06 | [RAG Talent](https://groover.co/en/influencer/profile/0.rag-talent/) | Instagram 33.5k · review outlet | Same Ol’ Strangers | Ask for an opener review |
@@ -35,17 +35,21 @@ Working range of 20k–120k on one relevant channel. Asterisks indicate creator 
 
 Use the first [Fight short](shorts.md) and the [dedication room](https://raisedbyweb.github.io/ureal-scared-of-the-dark/lights/r/fight/). Ask five willing listeners individually, “What stayed with you, and who came to mind?” Give them space to decline. If three independently remember the same moment, cut the clip around it. Otherwise test starting on the piano. No names, quotes or family stories go public without permission.
 
+For the first cut, use the album recording from 0:25.45 to 0:39.85. Open on the “Fight” dedication room. Ask “Who comes to mind?” and reveal the dedication to Hana on the final card. A later cut can open with Uriel answering the question in his own voice. After one play, ask each listener privately in their own language, “What do you remember first?” Record the moment in their own words before comparing answers. If the same musical or visual detail recurs in at least three of the five replies, keep it in the next cut. Otherwise try the piano opening.
+
+Draft TikTok caption for [@ItsUrealMusic](https://www.tiktok.com/@itsurealmusic): “I wrote Fight for my mother, Hana. Who did you think of when the chorus started?” The [Keshet performance page](https://www.mako.co.il/mako-vod-keshet/the-next-star-s3/shorts/Video-b4de2f3e2b6b151006.htm) is dated December 18, 2015. For a December 18, 2026 post, the caption can also mention the eleventh anniversary of that clip.
+
 ### 02 · dazelyrics
 
 The Icelandic curator pairs lyrics with music and also curates playlists. Their profile lists “Still You” by Ben Dey as a playlist pick. Check for a genuine crew connection there. Prepare one verified line with its exact start time. Let the curator choose the visual.
 
-> Would you try [Fight](https://open.spotify.com/track/1abPXWJ3vxjpblnjD7mFmu) with the dedication hidden until the last frame? Uriel wrote it for his mother, Hana. I’d love to see who listeners picture before they learn who he had in mind.
+> Would you try [Fight](https://open.spotify.com/track/1abPXWJ3vxjpblnjD7mFmu) with the dedication hidden until the last frame? Uriel wrote it for his mother, Hana. I’d love to see who listeners picture before they learn who he had in mind. Our distributor flags all nine album recordings for generative AI.
 
 If invited, send the approved text and a clean vertical take. Record a playlist add separately from a TikTok post.
 
 ### 03 · Don VG
 
-His music stories provide the opening. His usual hip-hop audience makes this a crossover experiment. Lead with the [2015 Keshet performance](https://www.mako.co.il/mako-vod-keshet/the-next-star-s3/shorts/Video-b4de2f3e2b6b151006.htm) as evidence. Offer new footage and link to the broadcast without reusing it.
+Hold this route. His public preferences include an exclusion for queer artists. Prioritize a more welcoming outlet for the campaign. Keep the Spanish pitch as a draft. Lead with the [2015 Keshet performance](https://www.mako.co.il/mako-vod-keshet/the-next-star-s3/shorts/Video-b4de2f3e2b6b151006.htm) as evidence. Offer new footage and link to the broadcast without reusing it.
 
 > Don, ¿te interesaría contar cómo una canción familiar llegó a un disco once años después? Uriel escribió [Fight](https://open.spotify.com/track/1abPXWJ3vxjpblnjD7mFmu) para su madre, Hana, y la cantó con su familia en televisión en 2015. En diciembre de 2026 salió la versión de Ureal. La distribuidora señala uso de IA generativa en las nueve grabaciones del álbum.
 
@@ -67,7 +71,7 @@ Recruit through [the video issue](https://github.com/RaisedByWeb/ureal-scared-of
 
 Use the review desk. Indie pop and songwriters feature prominently in its selections. Offer the paired video only if it exists and both performers agree.
 
-> Would you review [Same Ol’ Strangers](https://open.spotify.com/track/6x5K4iirP57iN9S50HGCGs) as an opening scene? The beat invites people onto a dance floor while the refrain leaves them alone. I’m curious whether you hear that tension carry into the much quieter second track.
+> Would you review [Same Ol’ Strangers](https://open.spotify.com/track/6x5K4iirP57iN9S50HGCGs) as an opening scene? The beat invites people onto a dance floor while the refrain leaves them alone. I’m curious whether you hear that tension carry into the much quieter second track. Our distributor flags all nine album recordings for generative AI.
 
 If the editor asks for more, supply the nine-track sequence and verified credits. Request permission before quoting a review in another pitch.
 
@@ -83,15 +87,15 @@ If requested, offer a short approved lyric translation. Let the creator determin
 
 The curator emphasizes distance and words left unsaid. Have Uriel select a line that supports that reading. Skip this route if the lyric does not fit.
 
-> [Imaginary Lover](https://music.apple.com/us/album/scared-of-the-dark/6843430278?i=6843430280) leaves me wondering whether the person being addressed was ever there. Would it fit the stretch of your playlist where missing someone turns into imagining them?
+> [Imaginary Lover](https://music.apple.com/us/album/scared-of-the-dark/6843430278?i=6843430280) leaves me wondering whether the person being addressed was ever there. Would it fit the stretch of your playlist where missing someone turns into imagining them? Our distributor flags all nine album recordings for generative AI.
 
 If accepted, share the playlist with credit. Treat any social coverage as a separate decision.
 
 ### 09 · Abbie
 
-Her playlist “i don't care how long it takes” favors intimate love songs. Try this only if the five listeners hear longing more than loss. Her profile reports a 1% share rate, so reserve this for a particularly strong fit.
+Her playlist “i don't care how long it takes” favors intimate love songs. Before pitching, play “Imaginary Lover” to five willing listeners and ask what feeling they heard first. Try this angle if at least three independently describe longing. Keep these answers separate from the “Fight” pilot. Her profile reports a 1% share rate, so reserve this for a particularly strong fit.
 
-> Would [Imaginary Lover](https://music.apple.com/us/album/scared-of-the-dark/6843430278?i=6843430280) work beside the quieter love songs on your playlist? The way the voice addresses one person makes it feel like overhearing a private conversation.
+> Would [Imaginary Lover](https://music.apple.com/us/album/scared-of-the-dark/6843430278?i=6843430280) work beside the quieter love songs on your playlist? The way the voice addresses one person makes it feel like overhearing a private conversation. Our distributor flags all nine album recordings for generative AI.
 
 If she passes, retire this angle. Avoid sending the entire album as a second attempt.
 
@@ -99,7 +103,7 @@ If she passes, retire this angle. Avoid sending the entire album as a second att
 
 Laura prioritizes soulful vocals and excludes fully AI-generated music. Confirm the voice and production credits. If eligibility is unclear, hold. If eligible, lead with the actual album vocal and identify any separate live take.
 
-> Laura, would you listen to the first refrain of [Fight](https://open.spotify.com/track/1abPXWJ3vxjpblnjD7mFmu) before reading the dedication? I’d love to know if the voice alone tells you who Uriel is singing to.
+> Laura, would you listen to the first refrain of [Fight](https://open.spotify.com/track/1abPXWJ3vxjpblnjD7mFmu) before reading the dedication? I’d love to know if the voice alone tells you who Uriel is singing to. Our distributor flags all nine album recordings for generative AI.
 
 If she asks, supply a fresh piano performance and the confirmed breakdown of contributions.
 
@@ -117,7 +121,7 @@ Invite anyone who enjoyed one track to [host a listening party](https://github.c
 
 ## When to follow up
 
-- **First week** — Run 01 and 05. If funded, test 02 and 04 first. Add 03 when the subtitled interview is ready. Keep the story and dance posts at least 48 hours apart so the team can see what changed.
+- **First week** — Run 01 and 05. If funded, test 02 and 04 first. Keep 03 on hold and reserve the Spanish interview for a suitable outlet. Keep the story and dance posts at least 48 hours apart so the team can see what changed.
 - **After seven days** — Check Groover feedback and returned credits. For an invited direct conversation, follow up once with the specific asset promised above. Close a decline or silence. Avoid a second channel.
 - **Second week** — Run 12. Choose the next two eligible leads based on what listeners remembered. If posts draw views but no one mentions a second song, change the invitation before spending again.
 - **Keep a private log** of ID, owner, date, cost, answer, public placement URL, and voluntary reports of another track played. Compare listeners and saves against the prior seven days in [issue #7](https://github.com/RaisedByWeb/ureal-scared-of-the-dark/issues/7), keeping artist analytics private. Overlapping releases make attribution uncertain. Share only public outcomes in GitHub.
