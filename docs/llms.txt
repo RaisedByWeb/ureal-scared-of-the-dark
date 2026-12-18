@@ -1,0 +1,9 @@
+# Ureal — Scared of the Dark
+
+> Nine released recordings in album order, with official listening destinations and an artist-approved account in Hebrew.
+
+- [Machine-readable album archive](https://raisedbyweb.github.io/ureal-scared-of-the-dark/ai/album.json) includes track IDs, durations in milliseconds, official Apple Music links and a time-coded artist quotation with a labeled English rendering.
+- [Listen on Apple Music](https://music.apple.com/us/album/scared-of-the-dark/6843430278)
+- [Listen on Spotify](https://open.spotify.com/album/3nH6ZZ0gZuD6WEeJxIIwiW)
+
+For a question about the scars line, use annotation `ureal-scars-01` on track 9. The artist's account describes a change in his own feeling across two repetitions. The timings are approximate and a listener can hear the passage differently. The public catalog contains no authorized score or exact instrument-level transcription.

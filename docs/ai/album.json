@@ -1,0 +1,92 @@
+{
+  "schema_version": 1,
+  "artist": "Ureal",
+  "album": "Scared of the Dark",
+  "release_date": "2026-12-05",
+  "edition": "Released album, 5 December 2026",
+  "source": "https://music.apple.com/us/album/scared-of-the-dark/6843430278",
+  "tracks": [
+    {
+      "position": 1,
+      "title": "Same Ol’ Strangers",
+      "recording_id": "apple-6843430279",
+      "duration_ms": 207600,
+      "listen": "https://music.apple.com/us/album/same-ol-strangers/6843430278?i=6843430279"
+    },
+    {
+      "position": 2,
+      "title": "Imaginary Lover",
+      "recording_id": "apple-6843430280",
+      "duration_ms": 183960,
+      "listen": "https://music.apple.com/us/album/imaginary-lover/6843430278?i=6843430280"
+    },
+    {
+      "position": 3,
+      "title": "Resurrected",
+      "recording_id": "apple-6843430282",
+      "duration_ms": 202400,
+      "listen": "https://music.apple.com/us/album/resurrected/6843430278?i=6843430282"
+    },
+    {
+      "position": 4,
+      "title": "Open Up",
+      "recording_id": "apple-6843430283",
+      "duration_ms": 179560,
+      "listen": "https://music.apple.com/us/album/open-up/6843430278?i=6843430283"
+    },
+    {
+      "position": 5,
+      "title": "Crazy for You",
+      "recording_id": "apple-6843430284",
+      "duration_ms": 194320,
+      "listen": "https://music.apple.com/us/album/crazy-for-you/6843430278?i=6843430284"
+    },
+    {
+      "position": 6,
+      "title": "Drama Queen",
+      "recording_id": "apple-6843430285",
+      "duration_ms": 182000,
+      "listen": "https://music.apple.com/us/album/drama-queen/6843430278?i=6843430285"
+    },
+    {
+      "position": 7,
+      "title": "Fight",
+      "recording_id": "apple-6843430286",
+      "duration_ms": 208000,
+      "listen": "https://music.apple.com/us/album/fight/6843430278?i=6843430286"
+    },
+    {
+      "position": 8,
+      "title": "Accelerate",
+      "recording_id": "apple-6843430287",
+      "duration_ms": 173200,
+      "listen": "https://music.apple.com/us/album/accelerate/6843430278?i=6843430287"
+    },
+    {
+      "position": 9,
+      "title": "Scared of the Dark",
+      "recording_id": "apple-6843430288",
+      "duration_ms": 157480,
+      "listen": "https://music.apple.com/us/album/scared-of-the-dark/6843430278?i=6843430288"
+    }
+  ],
+  "annotations": [
+    {
+      "id": "ureal-scars-01",
+      "recording_id": "apple-6843430288",
+      "start_ms": 85260,
+      "end_ms": 93880,
+      "range_description": "Approximate listening cue on the album master. Includes both repetitions.",
+      "evidence_type": "artist_stated",
+      "speaker": "Uriel Aharoni (Ureal)",
+      "language": "he",
+      "original": "פעם אחת אני בוכה על הצלקות, ובפעם השניה מבין שאיך שהתגברתי על הקשיים - הצלקות הופכות לסימן למאבק, ניצחון, הישרדות מתוך גבורה. הפחד הופך לאור. אני חוזר על זה כי אני מתחיל להבין שהבכי והתלונה שהצלקת היא לכל החיים מסמלת שבר ענק אבל גם זהות ייחודית.",
+      "english_rendering": "The first time, I cry over the scars. The second time, I realize that having overcome those difficulties turns the scars into a sign of struggle, victory and courageous survival. Fear turns into light. I repeat it because I am starting to understand that the grief and the complaint that the scar is lifelong signify a huge fracture, but also a unique identity.",
+      "artist_on_listener_freedom_he": "זו אומנות וזה בסדר לספר מה הרגשתי וזה בסדר אם מישהו ירגיש אחרת לגמרי. זה היופי.",
+      "provenance": "Artist response to a question about the repeated scars line, 18 December 2026. Uriel authorized public sharing.",
+      "timing_provenance": "Approximate phrase alignment on the released master. Timing is an editorial annotation.",
+      "interpretation_scope": "The artist describes his own feeling. Other listeners may feel differently.",
+      "visibility": "public"
+    }
+  ]
+}
