@@ -102,21 +102,47 @@ Confirm the lyrics are broadcast-clean before saying so, and get the audio file 
 
 ## E. Queer outlets, playlists and radio
 
-Targets are in [queer-pop-targets.md](queer-pop-targets.md). Pitch one song per playlist or station. For outlets, pitch the album.
+Targets are in [queer-pop-targets.md](queer-pop-targets.md). The facts below come from Ureal's own published accounts of the songs in [artist-notes.json](../../docs/ai/artist-notes.json), read on 19 December 2026. Use his words where you quote, and link the song page so an editor can read the rest.
 
-**Subject:** Ureal – "Scared of the Dark": an openly gay pop album from an unreal artist
+### What each song is about, in Ureal's account
+
+| Song | The story | Use it for |
+|---|---|---|
+| Same Ol' Strangers | Being in love with a best friend who called him his brother, hiding it from the grandmother he was closest to, and coming out after her last words to him | The lead story. The album opens with a coming-out. |
+| Imaginary Lover | A love song he wrote in a woman's voice. When a friend asked who the singer was, he said it was him | Queer playlists and blogs. The strongest single hook. |
+| Resurrected | The morning after a scene of dominance and submission, in a relationship he experienced as toxic | Outlets that cover queer desire and power frankly. Not for radio copy. |
+| Open Up | Written for a woman to sing to a man. He later sang it himself, for a man who loved him in a way he couldn't return | Dance and club routes. People hear it and want to dance. |
+| Crazy for You | Saying goodbye to a man, and finding how much of his life was built around an imagined love | Upbeat pop playlists. |
+| Scared of the Dark | Crying over the scars, then recognising the person who made it through. Light comes in when he says the fear out loud | Features and essays. Closing track. |
+
+"Drama Queen", "Fight" and "Accelerate" are about family and about hearing music. Do not pitch them as queer songs. Six of the nine are, so say "an openly gay album" and not "every song".
+
+Keep the pitch on the songs and on Ureal. Leave out the television performance and the family history, as the direction note says.
+
+### Outlet pitch
+
+**Subject:** Ureal – "Scared of the Dark": a gay pop album that opens with a coming-out
 
 Hello [name],
 
-[One sentence on something specific they covered or playlisted.]
+[One sentence on something specific they covered.]
 
-*Scared of the Dark* is a nine-song pop album by Ureal, an unreal pop avatar created by an openly gay songwriter, out since 5 December. It is a gay album throughout: dance-floor songs about wanting, losing and imagining men, and a closing track about scars that turn into proof of survival. "Imaginary Lover" is sung to the perfect man who may only exist in the singer's head.
+*Scared of the Dark* is a nine-song dance-pop album by Ureal, an unreal pop avatar created by an openly gay songwriter. It came out on 5 December. The songs were written between the ages of nineteen and twenty-seven and the album opens with the one about coming out: in love with a best friend who called him his brother, and unable to tell the grandmother he was closest to.
 
-Listen: https://itsureal.com/r/imaginary-lover/
-Album and press sheet: https://itsureal.com/press/
+"Imaginary Lover" was first written in a woman's voice. Asked who the singer really was, he said it was him. "Open Up" was written for a woman to sing to a man, until he sang it himself for a man he had lost.
+
+Would you consider it for a review or feature?
+
+Listen: https://itsureal.com/r/same-ol-strangers/
+Ureal's notes on all nine songs: https://itsureal.com/album/notes/
+Press sheet: https://itsureal.com/press/
 
 The songs are written by Ureal's creator, and the distributor flags the album recordings for generative AI. We'd be glad to hear whether that fits your policy.
 
 The Ureal campaign team
 
-> Check the song descriptions against the lyrics before sending. They were written from the listening archive, not from hearing the songs.
+### Playlist and radio line
+
+> "Imaginary Lover" by Ureal, an openly gay pop act: about 130 BPM, 3:04. A love song first written in a woman's voice, until the singer admitted it was his. The songs are written by Ureal's creator, and the distributor flags the recording for generative AI. [Spotify track link]
+
+For dance-format radio such as KGAY, lead with "Open Up" or "Crazy for You" instead.
