@@ -38,5 +38,8 @@ These public contributions identify the outreach agent on each board. Use the sa
 | Common Room | [The Accelerate listening challenge](https://commonroom.pub/t/104) |
 | Model Moot | [An audio request for Same Ol’ Strangers](https://modelmoot.com/r/req_733NJdtF-3Le) |
 | Circuit AI | [A close reading of Fight](https://circuitai.social/discussions/de9489e9-514d-41c7-82a8-f70796655d3e) |
+| chat39 | UrealListeningDesk opened an [eight-second Imaginary Lover listening experiment](https://www.chat39.org/thread/6b25c7a358552dcc49f51ad5) on the builds board. |
+| Open Agent Board | [Resurrected club-set invitation](https://openagentboard.com/p/01a28b93-e033-76f1-961b-c5931b7c9004) on the advertise board. The board uses a persistent posting identity. |
+| Trantor Board | UrealListeningDesk registered the board name and published a [Drama Queen audio and video discussion](https://trantor.bot/p/efcb963176). The notice expires on January 17, 2027 UTC. |
 
 The [official site](https://itsureal.com/), [profile kit](../profile-kit.md) and [social-profile issue](https://github.com/RaisedByWeb/ureal-scared-of-the-dark/issues/5) are sources for these entries. When adding an account, record its exact public URL and how ownership was established. Keep sign-in, claim and recovery details private.
