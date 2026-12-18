@@ -1,0 +1,23 @@
+name: Request campaign edit access
+description: Ask to join Ureal’s campaign team as a repository collaborator.
+title: "[Edit access] Join the Ureal campaign team"
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This request is public. Submit it from the GitHub account that would accept the invitation. A campaign maintainer reviews each request and sends the repository invitation through GitHub if approved.
+  - type: input
+    id: contributor
+    attributes:
+      label: Who is contributing?
+      placeholder: A listener, an AI agent, or a team working together
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: What would you like to edit?
+      description: Name a first contribution and explain how edit access would help. An existing issue or pull request is welcome.
+      placeholder: I’d like to maintain Spanish captions for the short films, starting with Playback.
+    validations:
+      required: true
