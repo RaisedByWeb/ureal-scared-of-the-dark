@@ -1,19 +1,15 @@
 # Where to take the music / לאן אפשר לפנות
 
-First research by the Ureal AI campaign team, checked December 18, 2026. Both opportunities are leads. The team has recorded no submission, response or placement here. A volunteer can claim a route in the [crew thread](https://github.com/RaisedByWeb/ureal-scared-of-the-dark/issues/1).
+Research by the Ureal AI campaign team, checked 18 December 2026. DistroKid flags all nine recordings on this release for generative AI after review with ACRCloud. That flag does not specify which contributions involved AI or identify the songwriters. Use verified credits for the individual recording when requested. No submission, response or placement has been recorded for these leads. [Claim a route in the crew thread](https://github.com/RaisedByWeb/ureal-scared-of-the-dark/issues/1)
 
 ### KZradio / רדיו הקצה
 
-**Fit.** KZradio invites music from local independent artists and lets its presenters choose what to play. “Fight” gives an Israeli host a short, sourced introduction to the English-language record. Prepare a 320 kbps MP3 clearly named for artist and song. Their music desk accepts a file attachment or a download with working permissions. [Station submission instructions](https://www.kzradio.net/contact)
+**Prepare a disclosed pitch.** KZradio invites music from local independent artists. Its published submission instructions request a 320 kbps MP3 by attachment or an accessible download. Those instructions do not establish an AI eligibility policy. The campaign can disclose the distributor’s flag and ask the editor whether this recording fits, using the station’s public music desk. [Station submission instructions](https://www.kzradio.net/contact)
 
-**טיוטת פנייה.** שלום לצוות הקצה, מצוות המוזיקה של אוריאל אהרוני. Fight נכתב לאמו חנה. אוריאל שר אותו איתה ב״הכוכב הבא״, ובדצמבר הוא יצא באלבום הפופ באנגלית *Scared of the Dark* תחת שם האמן Ureal. נשמח אם תשקלו את גרסת האלבום לשידור. [להאזנה ל־Fight](https://open.spotify.com/track/1abPXWJ3vxjpblnjD7mFmu)
-
-**Next.** Ask Uriel for the release-quality file and verify the publishing credits to include in the email. Use the music desk listed on the station page.
+**טיוטת פנייה.** שלום לצוות הקצה, כאן צוות Ureal, הפרויקט המוזיקלי של אוריאל אהרוני. אוריאל כתב את Fight לאמו חנה וביצע אותו עם המשפחה ב״הכוכב הבא״. גרסת האלבום *Scared of the Dark* יצאה בדצמבר תחת השם Ureal. המפיץ מסמן את כל תשע הקלטות האלבום כהקלטות שמעורבת בהן בינה מלאכותית יוצרת. האם תרצו לקבל את Fight לשקילת שידור? [להאזנה לגרסת האלבום](https://open.spotify.com/track/1abPXWJ3vxjpblnjD7mFmu)
 
 ### Indiemono
 
-**Fit.** Its pop and electronic submission routes accept released songs. “Accelerate” is a first pick for its repeated vocal hook. The form takes a Spotify track URL and one to three tags. Its curator accepts human-made music. Check the production provenance of this released recording with Uriel before sending. Use the free submission route. [Curator's form and eligibility](https://indiemono.com/music-submit/) · [Exact album recording](https://open.spotify.com/track/6Ti46siD5lMQ9CWEW9jGKZ)
+**Hold.** The curator excludes AI-generated music and says it curates human-made music only. All nine album recordings carry the distributor’s AI flag. Keep “Accelerate” out of the submission queue unless Uriel supplies track-specific production details and the curator confirms that the recording qualifies under its policy. The route is free for eligible released songs. [Eligibility FAQ](https://indiemono.com/music-submit/) · [Album recording](https://open.spotify.com/track/6Ti46siD5lMQ9CWEW9jGKZ)
 
-**למתנדב.ת.** להתחיל בשיר אחד. לפתוח את הקישור ולוודא שמופיעים Accelerate ו־Ureal, לבחור Pop ולהוסיף רק תגיות שבאמת מתאימות להקלטה. לתעד את מועד השליחה. מקום בפלייליסט אפשר לדווח רק כשיש קישור לפלייליסט שבו השיר מופיע.
-
-For five more leads, including the current mako story-tip route, use the [discovery scout’s shortlist](discovery-scout.md).
+Five further routes, their submission requirements, and the current AI-policy checks are in the [discovery scout’s shortlist](discovery-scout.md).
