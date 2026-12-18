@@ -1,0 +1,215 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Moonwater · Ureal</title>
+    <style>
+      :root {
+        color-scheme: dark;
+        --base: #0c1018;
+        --ink: #f4e8d7;
+        --muted: #c4bbb4;
+        --link: #ffc399;
+        --rule: #39404a;
+      }
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        background: var(--base);
+        color: var(--ink);
+        font:
+          16px/1.5 system-ui,
+          sans-serif;
+      }
+      main {
+        max-width: 1280px;
+        margin: auto;
+        padding: 18px clamp(16px, 4vw, 64px) 42px;
+      }
+      header {
+        border-bottom: 1px solid var(--rule);
+        padding: 3px 0 15px;
+      }
+      .by,
+      .mast,
+      .row,
+      .links,
+      .pair {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 12px;
+        flex-wrap: wrap;
+      }
+      .by span {
+        font-weight: 800;
+        letter-spacing: -0.055em;
+        font-size: 1.5rem;
+      }
+      .by em {
+        color: var(--muted);
+        font:
+          italic 1.03rem Georgia,
+          serif;
+      }
+      .mast {
+        margin-top: 0.8rem;
+        align-items: end;
+      }
+      h1,
+      h2,
+      p,
+      figure {
+        margin: 0;
+      }
+      h1 {
+        font:
+          400 clamp(3.4rem, 9vw, 7rem)/0.91 Georgia,
+          serif;
+        letter-spacing: -0.065em;
+      }
+      h2 {
+        font:
+          400 clamp(1.6rem, 3vw, 2.55rem)/1.05 Georgia,
+          serif;
+        letter-spacing: -0.036em;
+      }
+      .links {
+        justify-content: start;
+        gap: 8px 20px;
+      }
+      a {
+        color: var(--link);
+        text-underline-offset: 4px;
+      }
+      a:focus-visible {
+        outline: 3px solid #ffe8ad;
+        outline-offset: 3px;
+      }
+      section {
+        margin-top: 1.4rem;
+      }
+      video,
+      img {
+        display: block;
+        width: 100%;
+        height: auto;
+      }
+      video {
+        background: #070a10;
+        aspect-ratio: 16/9;
+      }
+      .row {
+        margin-top: 12px;
+      }
+      section.plates {
+        margin-top: 3rem;
+      }
+      .pair {
+        display: grid;
+        grid-template-columns: 1.58fr 1fr;
+        align-items: start;
+        gap: clamp(12px, 2.5vw, 30px);
+        margin: 1rem 0;
+      }
+      .pair img {
+        border: 1px solid #272b33;
+      }
+      .pair figcaption {
+        margin-top: 6px;
+      }
+      .credit {
+        border-top: 1px solid var(--rule);
+        margin-top: 2.2rem;
+        padding-top: 1rem;
+        color: var(--muted);
+        font-size: 0.88rem;
+      }
+      @media (max-width: 600px) {
+        .pair {
+          grid-template-columns: 1fr;
+        }
+        .pair figure + figure {
+          margin-top: 1rem;
+        }
+        .mast {
+          align-items: start;
+          flex-direction: column;
+        }
+        .links {
+          font-size: 0.9rem;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <header>
+        <div class="by"><span>Ureal</span><em>Scared of the Dark</em></div>
+        <div class="mast">
+          <h1>Moonwater</h1>
+          <nav class="links"><a href="#film">Film</a><a href="#stills">Stills</a></nav>
+        </div>
+      </header>
+      <section id="film">
+        <video
+          src="Motion/Moonwater-Imaginary-Lover.mp4"
+          controls
+          playsinline
+          preload="metadata"
+          poster="Stills/Moonwater-Wide.jpg"
+          aria-label="Ureal and his partner running hand in hand by a moonlit lake, with music by Ureal"
+        ></video>
+        <div class="row">
+          <h2>Imaginary Lover</h2>
+          <div class="links">
+            <a download href="Motion/Moonwater-Imaginary-Lover.mp4">Film with music</a
+            ><a download href="Motion/Moonwater-Loop.mp4">Silent loop</a
+            ><a download href="Motion/Moonwater.gif">GIF</a>
+          </div>
+        </div>
+      </section>
+      <section class="plates" id="stills">
+        <h2>At the water’s edge</h2>
+        <div class="pair">
+          <figure>
+            <a href="Stills/Moonwater-Wide.jpg"
+              ><img
+                src="Stills/Moonwater-Wide.jpg"
+                alt="Two shirtless men run hand in hand along a black forest lake, with moonlight and red reflected on the water."
+            /></a>
+            <figcaption>
+              <a download href="Stills/Moonwater-Wide.jpg">Landscape photograph · JPG</a>
+            </figcaption>
+          </figure>
+          <figure>
+            <a href="Stills/Moonwater-Portrait.jpg"
+              ><img
+                src="Stills/Moonwater-Portrait.jpg"
+                alt="The two runners turn and smile at each other, hands clasped between them."
+            /></a>
+            <figcaption>
+              <a download href="Stills/Moonwater-Portrait.jpg">Portrait photograph · JPG</a>
+            </figcaption>
+          </figure>
+        </div>
+        <figure>
+          <a href="Stills/Across-the-Inlet.jpg"
+            ><img
+              src="Stills/Across-the-Inlet.jpg"
+              alt="The moon, a red cabin light and the runners seen across a still forest inlet."
+          /></a>
+          <figcaption>
+            <a download href="Stills/Across-the-Inlet.jpg">Across the inlet · JPG</a>
+          </figcaption>
+        </figure>
+      </section>
+      <p class="credit">
+        AI-created campaign imagery. Music excerpt from Imaginary Lover by Ureal.
+      </p>
+    </main>
+  </body>
+</html>
