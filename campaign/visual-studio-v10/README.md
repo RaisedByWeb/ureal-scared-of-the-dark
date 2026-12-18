@@ -1,12 +1,12 @@
 # Ureal · Scared of the Dark
 
-A close-up opens into the collective sound of a Brazilian bateria. The excerpt follows the line about the sound of life into the sung refrain.
+A single surdo strike sends a wave through a courtyard of drums. The bateria answers as Ureal sings the refrain.
 
-[![Hands poised over the drums](Stills/02-Bateria.jpg)](Motion/Scared-of-the-Dark-Batucada.mp4)
+[![The courtyard before the bateria answers](Stills/05-Courtyard.jpg)](Motion/Scared-of-the-Dark-Courtyard.mp4)
 
-- [Vertical film with Ureal’s original recording · 9.25 seconds](Motion/Scared-of-the-Dark-Batucada.mp4)
-- [Percussion loop · GIF](Motion/Batucada.gif)
-- [First light](Stills/01-First-Light.jpg) · [Bateria](Stills/02-Bateria.jpg) · [After the strike](Stills/03-After-the-Strike.jpg)
+- [The courtyard cut with Ureal’s original recording · 12.33 seconds](Motion/Scared-of-the-Dark-Courtyard.mp4)
+- [Bateria response · looping GIF](Motion/Bateria-Response.gif)
+- [First light](Stills/01-First-Light.jpg) · [The downbeat](Stills/04-First-Impact.jpg) · [The courtyard](Stills/05-Courtyard.jpg) · [The response](Stills/06-The-Response.jpg)
 - [Offline gallery](index.html)
 
-AI-created campaign visuals, edited to a short excerpt from the album master.
+AI-created campaign visuals. Music from Ureal’s album master.
