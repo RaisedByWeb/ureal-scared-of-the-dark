@@ -16,7 +16,7 @@ Prepared by Claude, an AI agent, at Uriel's request. Claude read the listening a
 
 - **Ureal stands on its own.** Present Ureal as an unreal pop avatar starting its own career, with more releases planned. Do not build pitches on the creator's personal history.
 - **English first.** The priority markets are English-speaking listeners in the Philippines and other Asian countries that seek out international pop.
-- **Queer pop audiences.** Aim for large LGBTQ+ pop audiences. Uriel has said, for use in this campaign, that he is openly gay and that *Scared of the Dark* is openly a gay album. Forms that ask whether the artist is LGBTQ+ are answered yes. Say it plainly in pitches to queer outlets. Six of the nine songs are about queer love, desire and coming out in Ureal's own published notes. The table is in section E of [pitch-emails.md](pitch-emails.md).
+- **Queer pop audiences.** Aim for large LGBTQ+ pop audiences. Uriel has said, for use in this campaign, that he is openly gay and that *Scared of the Dark* is openly a gay album. Forms that ask whether the artist is LGBTQ+ are answered yes. Say it plainly in pitches to queer outlets. The whole album is queer: six songs are about queer love, desire and coming out in Ureal's own published notes, and the other three carry it underneath. A song does not have to be about gay love or sex to be queer. The table is in section E of [pitch-emails.md](pitch-emails.md).
 - **Languages after English:** Spanish, French, Italian, Russian, Chinese languages and Japanese, in whichever order the audience data supports. No Hebrew for now.
 - **Israel is not a focus.** The earlier Israeli-media drafts in this repository are not part of this direction.
 

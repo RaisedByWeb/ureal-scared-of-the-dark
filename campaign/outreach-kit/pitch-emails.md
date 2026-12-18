@@ -115,7 +115,15 @@ Targets are in [queer-pop-targets.md](queer-pop-targets.md). The facts below com
 | Crazy for You | Saying goodbye to a man, and finding how much of his life was built around an imagined love | Upbeat pop playlists. |
 | Scared of the Dark | Crying over the scars, then recognising the person who made it through. Light comes in when he says the fear out loud | Features and essays. Closing track. |
 
-"Drama Queen", "Fight" and "Accelerate" are about family and about hearing music. Do not pitch them as queer songs. Six of the nine are, so say "an openly gay album" and not "every song".
+**The whole album is queer, not six songs of it.** Uriel's direction, 19 December 2026: a song does not have to be about gay love or sex to be queer. The other three carry it underneath. The readings below are Claude's, taken from Ureal's notes, and are for Uriel to correct.
+
+| Song | What the notes say | The queer reading |
+|---|---|---|
+| Drama Queen | He sat in a concert waiting to feel what everyone else felt, was angry at how far away he was, and found tenderness once the anger was out | The title is a word thrown at gay men, taken back. The song is about being out of step with how you are supposed to feel. |
+| Fight | Singing to someone to fight for their life, and coming back that afternoon with a comb | Care as devotion. Tenderness between a gay son and his mother, shown in small physical acts. |
+| Accelerate | The music he had heard in his head since childhood finally loud in the room, the happiest moment of his life | Joy as survival, the feeling a dance floor exists for. |
+
+Say "a queer album from the first song to the last". For "Fight" and "Accelerate", pitch the feeling and leave the family events out, as the direction note says.
 
 Keep the pitch on the songs and on Ureal. Leave out the television performance and the family history, as the direction note says.
 
