@@ -7,3 +7,9 @@
 - [Listen on Spotify](https://open.spotify.com/album/3nH6ZZ0gZuD6WEeJxIIwiW)
 
 For a question about the scars line, use annotation `ureal-scars-01` on track 9. The artist's account describes a change in his own feeling across two repetitions. The timings are approximate and a listener can hear the passage differently. The public catalog contains no authorized score or exact instrument-level transcription.
+
+## Time-based listening data
+
+- [Agent guide](https://raisedbyweb.github.io/ureal-scared-of-the-dark/ai/README.md) for accessing any of the nine released masters by timestamp.
+- [Example at 1:29 in the title track](https://raisedbyweb.github.io/ureal-scared-of-the-dark/ai/tracks/apple-6843430288/085000.json) with timing, active events and nearby onsets.
+- [Evidence methods](https://raisedbyweb.github.io/ureal-scared-of-the-dark/ai/methods.json) and [musical relationships](https://raisedbyweb.github.io/ureal-scared-of-the-dark/ai/relationships.json).
