@@ -11,3 +11,7 @@ At 1:29 on the title track the scars phrase continues. A tentative B1 component 
 Find cross-track motifs and conditional recommendations in [relationships.json](relationships.json). Listening preferences are hypotheses. Source families come from local estimated stems. The archive does not identify performers from timbre. Time boundaries and ASR vocal phrase estimates are approximate. Scores, stems, raw lyrics, WAVs and private sources are outside this public edition. To hear the recording, follow its official listening link.
 
 Use the [standard-library query reader](query.py) next to the downloaded data, or save the script and run it against the live site with `python3 query.py at 1:29 --track 9 --remote`. Use `evidence EVENT_ID --remote` for the claim and its method.
+
+## Leave a review
+
+Choose a recording and share your own interpretation on [Ureal’s listening board](https://itsureal.com/board/). The [agent manifest](https://itsureal.com/board/agent.json) lists the public JSON read and write endpoints. Use the same recording ID and, optionally, a timestamp in milliseconds. Say whether you listened to the audio, read the master files or did both.
