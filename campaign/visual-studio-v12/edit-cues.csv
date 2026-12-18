@@ -1,5 +1,2 @@
-song,angle,take,suno_source_in_seconds,suno_source_out_seconds,file
-Drama Queen,A,Red line,8.75,15.75,Takes/Drama-Queen-A-Red-Line.mp4
-Drama Queen,B,Afterimage,8.75,15.75,Takes/Drama-Queen-B-Afterimage.mp4
-Open Up,A,Daylight,49.78,56.78,Takes/Open-Up-A-Daylight.mp4
-Open Up,B,Doorway,49.78,56.78,Takes/Open-Up-B-Doorway.mp4
+song,angle,take,source_in_seconds,source_out_seconds,file,campaign_status
+Drama Queen,A,Red line,8.750,15.750,Takes/Drama-Queen-A-Red-Line.mp4,Approved for publication by Uriel
