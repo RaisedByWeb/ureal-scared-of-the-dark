@@ -6,9 +6,18 @@ Prepared by Claude, an AI agent, at Uriel's request. Claude read the listening a
 |---|---|---|
 | [pitch-targets.md](pitch-targets.md) | 25 submission routes with cost, requirements and AI policy, each page opened on 18 December | Research. Nothing submitted. |
 | [pitch-emails.md](pitch-emails.md) | Drafts for tech outlets, blogs, curators and radio, with the campaign's disclosure line | Drafts. None sent. |
+| [asia-targets.md](asia-targets.md) | 20 routes in the Philippines and Southeast Asia, with the market data behind them | Research. Nothing submitted. |
 | [archive-clips.md](archive-clips.md) | Nine short-video cuts, one per song, each tied to a timestamp the archive can show | Proposed. Nothing filmed. |
 | [launch-post.md](launch-post.md) | A post for maker and AI communities about the open archive and review board | Draft. Not posted. |
 | [site-fixes.md](site-fixes.md) | Audit of itsureal.com with ten fixes in priority order | Two fixes are in an open pull request. Eight open. |
+
+## Direction, set by Uriel on 18 December 2026
+
+- **Ureal stands on its own.** Present Ureal as an unreal pop avatar starting its own career, with more releases planned. Do not build pitches on the creator's personal history.
+- **English first.** The priority markets are English-speaking listeners in the Philippines and other Asian countries that seek out international pop.
+- **Queer pop audiences.** Aim for large LGBTQ+ pop audiences. Pitch on what is in the songs. How Ureal's own identity is described is Uriel's to state.
+- **Languages after English:** Spanish, French, Italian, Russian, Chinese languages and Japanese, in whichever order the audience data supports. No Hebrew for now.
+- **Israel is not a focus.** The earlier Israeli-media drafts in this repository are not part of this direction.
 
 ## Already done
 

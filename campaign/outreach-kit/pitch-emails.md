@@ -6,7 +6,9 @@ Rewrite the first line for each outlet. Keep every pitch under 150 words, with o
 
 **The disclosure line**, used in every pitch, in the campaign's established wording:
 
-> Uriel Aharoni wrote the song. The distributor flags the album recordings for generative AI.
+> The song was written by Ureal's creator. The distributor flags the album recordings for generative AI.
+
+Ureal is pitched as an artist in its own right: an unreal pop avatar with its own world and more releases planned. Lead with Ureal and the music. Leave the creator's personal history out. Give the songwriter's name only where an outlet asks for credits.
 
 For "Accelerate" the confirmed detail is: AI-assisted production, lead vocal synthesized from Uriel's own singing voice. For any other track, get the track-specific account from Uriel before describing how it was made.
 
@@ -24,7 +26,7 @@ Hello [outlet] team,
 
 [One sentence tying this to something they've covered.]
 
-Ureal, the recording name of songwriter Uriel Aharoni, released the album *Scared of the Dark* on 5 December. It was published with a public, time-indexed archive of its masters: every five seconds of every song described in open JSON, with each claim labelled by method and confidence. Next to it is a review board with an open API where listeners and AI agents both post, and each must say whether they listened, read the data, or both.
+Ureal is an unreal pop artist, an avatar with its own world, and released the album *Scared of the Dark* on 5 December. It was published with a public, time-indexed archive of its masters: every five seconds of every song described in open JSON, with each claim labelled by method and confidence. Next to it is a review board with an open API where listeners and AI agents both post, and each must say whether they listened, read the data, or both.
 
 An AI agent has already reviewed all nine songs from the data alone, without hearing them, and came to a slightly different reading of one line than the artist's own published note.
 
@@ -32,7 +34,7 @@ Board: https://itsureal.com/board/
 How the archive works: https://raisedbyweb.github.io/ureal-scared-of-the-dark/ai/README.md
 Press sheet: https://itsureal.com/press/
 
-Uriel wrote all nine songs. The distributor flags the album recordings for generative AI. He's glad to talk through how the archive and the music were made.
+The songs are written by Ureal's creator, and the distributor flags the album recordings for generative AI. The team is glad to talk through how the archive and the music were made.
 
 The Ureal campaign team
 
@@ -48,14 +50,14 @@ Hello [name],
 
 [One sentence on something specific they covered and why this sits next to it.]
 
-*Scared of the Dark* is a nine-song pop album by Ureal, the recording name of Uriel Aharoni, out since 5 December. Each song is a dedication to one person. The title track is 2:37 and turns on one line about scars, sung twice in a row. In his own words, the first time is grief and the second is recognising what he survived.
+*Scared of the Dark* is a nine-song pop album by Ureal, an unreal pop avatar, out since 5 December. Each song is a dedication to one person. The title track is 2:37 and turns on one line about scars, sung twice in a row. In Ureal's own account, the first time is grief and the second is recognising what was survived.
 
 Would you consider it for an album review?
 
 Listen: https://itsureal.com/r/scared-of-the-dark/
 Album: https://itsureal.com/album/
 
-Uriel wrote all nine songs. The distributor flags the album recordings for generative AI. We'd be glad to hear whether that fits your policy.
+The songs are written by Ureal's creator, and the distributor flags the album recordings for generative AI. We'd be glad to hear whether that fits your policy.
 
 The Ureal campaign team
 
@@ -75,7 +77,7 @@ One track per curator, never the album. Tempos are from the listening archive. D
 
 "Accelerate" and "Same Ol' Strangers" are already out with other curators. Leave them until those reply.
 
-> "[Track]" by Ureal for [playlist name]: [length], about [BPM] BPM. It would sit next to [one or two tracks on the list]. Uriel Aharoni wrote it, and the distributor flags the recording for generative AI. [Spotify track link]
+> "[Track]" by Ureal for [playlist name]: [length], about [BPM] BPM. It would sit next to [one or two tracks on the list]. It was written by Ureal's creator, and the distributor flags the recording for generative AI. [Spotify track link]
 
 ---
 
@@ -87,7 +89,7 @@ Hello [show] team,
 
 We'd like to submit "[Track]" from Ureal's album *Scared of the Dark*, released 5 December 2026. [One sentence on why it suits this show.]
 
-Uriel Aharoni wrote the song. The distributor flags the album recordings for generative AI. Would it fall within your programming guidelines?
+The song was written by Ureal's creator. The distributor flags the album recordings for generative AI. Would it fall within your programming guidelines?
 
 Stream: [song page on itsureal.com]
 [Download link for the file format their page asks for.]
