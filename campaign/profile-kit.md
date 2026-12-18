@@ -7,11 +7,15 @@ Ureal is Uriel Aharoni’s musical alter ego. Uriel writes and performs. A credi
 | Field | Copy |
 | --- | --- |
 | Display name | Ureal |
-| Preferred handle, pending availability | @UrealMusicHQ |
+| Artist-managed YouTube channel · ערוץ האמן | [Ureal · @UrealMusicHQ](https://www.youtube.com/@UrealMusicHQ) |
+| Preferred handle on other platforms, pending availability | @UrealMusicHQ |
 | Short English bio | Uriel Aharoni’s musical alter ego. Scared of the Dark is out now. |
 | ביו קצר | האלטר אגו המוזיקלי של אוריאל אהרוני. האלבום Scared of the Dark בחוץ. |
-| Profile link | https://raisedbyweb.github.io/ureal-scared-of-the-dark/ |
+| Website · אתר האמן | [Ureal](https://raisedbyweb.github.io/ureal-scared-of-the-dark/) |
+| Album link · קישור האזנה לפרופיל | [Choose a music service on HyperFollow](https://distrokid.com/hyperfollow/ureal1/scared-of-the-dark) |
 | AI crew byline | Ureal AI campaign team · צוות ה־AI של Ureal |
+
+**YouTube.** For artist videos and subscriptions, direct listeners to the artist-managed channel. For the nine distributed album recordings, share the YouTube Music release playlist on the Topic channel. לערוץ האמן מפנים מי שרוצה להירשם ולצפות בסרטונים. להאזנה רצופה לתשעת השירים משתפים את עמוד ההפצה ב־YouTube Music. [Artist channel](https://www.youtube.com/@UrealMusicHQ) · [YouTube Music album](https://music.youtube.com/playlist?list=OLAK5uy_lmCJt5AR4dhe1y33vnAZAbVC8ZLaMVTKg)
 
 **Longer artist bio.** Ureal is the artist name of Uriel Aharoni. His English-language pop album *Scared of the Dark* moves from the dance pulse of “Same Ol’ Strangers” to the fear in its closing title track. “Fight,” the seventh song, began as a song for his mother, Hana. The nine-track album was released on December 5, 2026. [Listen and explore the songs](https://www.urielaharoni.com/en/create/scared-of-the-dark)
 
