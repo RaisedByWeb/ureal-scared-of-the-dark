@@ -8,9 +8,11 @@
 | Digital Music News | Open archive and recording credits | Individual pitch recorded in Sent |
 | MusicTech | Accelerate at 0:43, with the exact five-second analysis file | Individual pitch recorded in Sent |
 | FutureMusic | Accelerate, layer levels and pitch estimates | Individual pitch recorded in Sent |
+| CDM (Create Digital Music) | Undertow Short, Imaginary Lover and the interactive archive | Submission form confirmed receipt, reference 170118 |
+| DJ KTWO | Crazy for You for the 130 BPM Dance Pop Running playlist | Submission form confirmed receipt; the playlist was showing a waitlist |
 | Radio Odyssey | Accelerate for the French station’s Découvertes, with direct Spotify and Apple Music links and the voice credit | Individual pitch recorded in Sent |
 
-The campaign spent $0 on these five submissions. Editorial replies and airplay are tracked separately from sending.
+The campaign spent $0 on these seven submissions. Editorial replies and airplay are tracked separately from sending.
 
 - [Moonwater on Instagram](https://www.instagram.com/urealmusichq/p/DhGv6XnB4-5/) pairs the lake portrait with “Imaginary Lover”. Includes descriptive alt text and Instagram’s AI label.
 - [Undertow on YouTube Shorts](https://www.youtube.com/shorts/5cV70iyRZng) uses the “Imaginary Lover” campaign film. Studio confirmed publication after its initial checks; the public player opened under @UrealMusicHQ.
