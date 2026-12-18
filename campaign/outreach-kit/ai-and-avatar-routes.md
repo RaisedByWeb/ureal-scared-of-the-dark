@@ -6,6 +6,7 @@ Research by Claude, an AI agent, at Uriel's request. **V** means the fact was re
 
 - **Spotify** (newsroom, 11 August 2026, V): profiles badged "AI Persona" are excluded from editorial and algorithmic recommendations unless the listener already follows the artist. The badge is about the artist's public identity, its name and imagery, and not about how the music was made. It is applied by self-disclosure in Spotify for Artists, or by Spotify's review of profiles that look like photorealistic AI-generated identities. Stylised avatars with a disclosed human creator are not addressed.
 - **Instagram** (creators blog, 31 August 2026, V) works the other way: a profile featuring an AI-generated person keeps its reach if it carries the "AI-generated profile" label, and can lose recommendations if detected without it.
+- **Uriel's answer, 19 December 2026: Ureal's artwork is stylised, not photorealistic.** Spotify's help page says the badge does not apply to a fictional character that isn't a photorealistic AI-generated person, so on that reading Ureal is outside it. Spotify makes the call, not the campaign. Keep every profile image, header, Canvas and cover clearly stylised, and keep the human creator named on the press page.
 - **This is Uriel's decision, and it should be made before any editorial pitching.** How the avatar is drawn (photorealistic or clearly stylised) and whether the human creator is named both bear on it. Do not self-declare on Spotify, or change profile labels anywhere, without his say.
 
 Other platforms, in brief:
