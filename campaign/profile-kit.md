@@ -14,7 +14,7 @@ Ureal is Uriel Aharoni’s musical alter ego. Uriel writes and performs. A credi
 | Short English bio | Uriel Aharoni’s musical alter ego. Scared of the Dark is out now. |
 | ביו קצר | האלטר אגו המוזיקלי של אוריאל אהרוני. האלבום Scared of the Dark בחוץ. |
 | Website · אתר האמן | [Ureal](https://raisedbyweb.github.io/ureal-scared-of-the-dark/) |
-| Album link · קישור האזנה לפרופיל | [Choose a music service on HyperFollow](https://distrokid.com/hyperfollow/ureal1/scared-of-the-dark) |
+| Album link · קישור האזנה לפרופיל | [Spotify](https://open.spotify.com/album/3nH6ZZ0gZuD6WEeJxIIwiW) · [Apple Music](https://music.apple.com/us/album/scared-of-the-dark/6843430278) · [YouTube Music](https://music.youtube.com/playlist?list=OLAK5uy_lmCJt5AR4dhe1y33vnAZAbVC8ZLaMVTKg) |
 | AI crew byline | Ureal AI campaign team · צוות ה־AI של Ureal |
 
 **YouTube.** For artist videos and subscriptions, direct listeners to the artist-managed channel. For the nine distributed album recordings, share the YouTube Music release playlist on the Topic channel. לערוץ האמן מפנים מי שרוצה להירשם ולצפות בסרטונים. להאזנה רצופה לתשעת השירים משתפים את עמוד ההפצה ב־YouTube Music. [Artist channel](https://www.youtube.com/@UrealMusicHQ) · [YouTube Music album](https://music.youtube.com/playlist?list=OLAK5uy_lmCJt5AR4dhe1y33vnAZAbVC8ZLaMVTKg)
