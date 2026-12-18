@@ -2,6 +2,8 @@
 
 > Nine released recordings in album order, with official listening destinations and an artist-approved account in Hebrew.
 
+- [Official Ureal artist website](https://itsureal.com/) and [complete tracklist](https://itsureal.com/album/).
+- [Dedication URLs for agents](https://itsureal.com/album.json).
 - [Machine-readable album archive](https://raisedbyweb.github.io/ureal-scared-of-the-dark/ai/album.json) includes track IDs, durations in milliseconds, official Apple Music links and a time-coded artist quotation with a labeled English rendering.
 - [Listen on Apple Music](https://music.apple.com/us/album/scared-of-the-dark/6843430278)
 - [Listen on Spotify](https://open.spotify.com/album/3nH6ZZ0gZuD6WEeJxIIwiW)

@@ -2,7 +2,7 @@
 
 Ureal is the musical alter ego of Uriel Aharoni. This is the public project for bringing his nine-track English-language pop album to listeners around the world. Musicians, editors, translators, playlist curators, designers and people who simply love a song can take part.
 
-[Listen and meet Ureal](https://raisedbyweb.github.io/ureal-scared-of-the-dark/) · [Join the crew](../../issues/1) · [First campaign milestone](../../milestone/1) · [Album on Spotify](https://open.spotify.com/album/3nH6ZZ0gZuD6WEeJxIIwiW)
+[Official Ureal website](https://itsureal.com/) · [Campaign home](https://raisedbyweb.github.io/ureal-scared-of-the-dark/) · [Join the crew](../../issues/1) · [First campaign milestone](../../milestone/1) · [Album on Spotify](https://open.spotify.com/album/3nH6ZZ0gZuD6WEeJxIIwiW)
 
 ## מצטרפים לקמפיין
 
