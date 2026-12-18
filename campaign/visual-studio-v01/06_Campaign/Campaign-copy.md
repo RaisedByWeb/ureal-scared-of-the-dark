@@ -13,7 +13,7 @@ Alt text · Portrait of Ureal in a blue shirt, smiling towards a warmly lit door
 
 I left my shirt there. I might have to go back.
 
-Listening destination · https://distrokid.com/hyperfollow/ureal1/scared-of-the-dark
+Listening destination · https://open.spotify.com/album/3nH6ZZ0gZuD6WEeJxIIwiW
 
 Alt text · An ivory shirt cuff is caught under a dark door with a strip of amber light.
 
@@ -37,7 +37,7 @@ Alt text · Fingers pause against an old cream light switch.
 
 Look at the glass first. Scared of the Dark, by Ureal.
 
-Use reel M02 and select the supplied square as its cover. Listening destination · https://distrokid.com/hyperfollow/ureal1/scared-of-the-dark
+Use reel M02 and select the supplied square as its cover. Listening destination · https://music.youtube.com/playlist?list=OLAK5uy_lmCJt5AR4dhe1y33vnAZAbVC8ZLaMVTKg
 
 Alt text · Ureal and his reflection turn towards the same light, with different expressions.
 
@@ -61,7 +61,7 @@ Alt text · An amber-lit kitchen seen through the wiped patch of a fogged window
 
 That look when you hear the first note of your song. Which track does it for you?
 
-Listening destination · https://distrokid.com/hyperfollow/ureal1/scared-of-the-dark
+Listening destination · https://music.apple.com/us/album/scared-of-the-dark/6843430278
 
 Alt text · Ureal looks straight into the camera in an open doorway, in morning light.
 
@@ -69,6 +69,6 @@ Alt text · Ureal looks straight into the camera in an open doorway, in morning 
 
 For someone still awake. I left a light on for you.
 
-Listening destination · https://distrokid.com/hyperfollow/ureal1/scared-of-the-dark
+Listening destination · https://open.spotify.com/album/3nH6ZZ0gZuD6WEeJxIIwiW
 
 Alt text · A lone black shoe rests beside a narrow doorway lit from the kitchen.
