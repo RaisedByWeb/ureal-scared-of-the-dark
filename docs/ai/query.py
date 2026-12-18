@@ -38,9 +38,23 @@ def read_public(arg,timestamp,load):
         text=[x['claim'] for x in sounding if x['kind']=='pitch']
         attacks=[x for x in near if x['kind']=='attack']
         return dict(scope='public',recording_id=r['recording_id'],at_ms=t,count=len(annotations)+len(overlaps),answer=(' '.join(text[:3]) if text else 'No indexed pitch continues through this instant.')+(f" Nearest attack candidate at {attacks[0]['start_ms']/1000:.3f} s." if attacks else ''),already_sounding=sounding,beginnings_within_250ms=near,context=context,artist_testimony=annotations,source_files=paths,methods='methods.json',listen=r['listen'])
+    if arg.action in ('story','find','evidence') and data.get('artist_notes_file'):
+        notes=load(data['artist_notes_file'])
+        def add_notes(prefix,recording_id,blocks):
+            for i,block in enumerate(blocks,1):
+                stories.append(dict(id=f'{prefix}/{i}',recording_id=recording_id,evidence_type='artist_stated',
+                    form='Edited first-person account; English translated from Hebrew',he=block['he'],en=block['en'],
+                    source_questions=block['source_questions'],source=data['artist_notes']))
+        if not arg.track and not arg.version:
+            for section in ('album_notes','listening_notes','mastering'):
+                value=notes[section]
+                add_notes(section,None,value if isinstance(value,list) else [value])
+        for item in notes['tracks']:
+            if item['recording_id'] in allowed:
+                add_notes(item['recording_id']+'/liner-note',item['recording_id'],item['paragraphs'])
     if arg.action=='story':
         term=arg.value.casefold()
-        return response([r for r in stories if term in ' '.join([r['id'],r['original'],r['english_rendering']]).casefold()])
+        return response([r for r in stories if term in ' '.join([r['id'],r.get('original',''),r.get('english_rendering',''),r.get('he',''),r.get('en','')]).casefold()])
     if arg.action=='listen':return empty
     graph=load('relationships.json')
     links=[x for x in graph['relationships'] if any(e['recording_id'] in allowed for e in x['endpoints'])]
