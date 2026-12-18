@@ -3,6 +3,12 @@ const get = id => document.getElementById(id);
 const canvas = get('poster'), track = get('track'), size = get('size'), save = get('save');
 const ctx = canvas.getContext('2d'), avatar = new Image();
 let hebrew = false;
+let artworkFailed = false;
+function showArtworkError() {
+  get('status').textContent = hebrew
+    ? 'הטעינה של תמונת האמן נכשלה. רעננו את העמוד ונסו שוב.'
+    : 'The artist artwork could not load. Refresh the page to try again.';
+}
 for (const title of tracks) track.add(new Option(title, title));
 track.value = tracks[8];
 function setLanguage() {
@@ -19,9 +25,12 @@ function setLanguage() {
   save.textContent = hebrew ? 'הורדת PNG' : 'Download PNG';
   canvas.setAttribute('aria-label', hebrew ? 'תצוגה מקדימה של כרטיס השיתוף' : 'Preview of your Ureal social card');
   get('status').textContent = '';
+  if (artworkFailed) showArtworkError();
 }
 function draw() {
   const w = canvas.width, h = canvas.height = Number(size.value);
+  ctx.direction = 'ltr';
+  ctx.textAlign = 'left';
   const extent = Math.min(h,w * 1.37);
   ctx.fillStyle = '#11100e'; ctx.fillRect(0,0,w,h);
   if (avatar.naturalWidth) {
@@ -39,7 +48,7 @@ function draw() {
   ctx.fillText(track.value,64,h-190);ctx.fillStyle='#edc691';ctx.fillRect(64,h-141,w-128,2);
   ctx.font='34px system-ui';ctx.fillText('SCARED OF THE DARK',64,h-74);
   ctx.textAlign='right';ctx.fillText(String(track.selectedIndex+1).padStart(2,'0')+' / 09',w-64,h-74);ctx.textAlign='left';
-  save.disabled=false;
+  save.disabled = !avatar.complete || !avatar.naturalWidth;
 }
 function download(){
   canvas.toBlob(blob=>{
@@ -50,6 +59,12 @@ function download(){
     get('status').textContent=hebrew?'הכרטיס מוכן להורדה.':'Your card is ready to download.';
   },'image/png');
 }
-avatar.onload=draw;avatar.onerror=draw;avatar.src='../assets/ureal-avatar.webp';
+avatar.onload = draw;
+avatar.onerror = () => {
+  artworkFailed = true;
+  draw();
+  showArtworkError();
+};
+avatar.src = '../assets/ureal-avatar.webp';
 track.onchange=draw;size.onchange=draw;save.onclick=download;get('lang').onclick=()=>{hebrew=!hebrew;setLanguage();};
 setLanguage();draw();
