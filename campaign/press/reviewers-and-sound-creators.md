@@ -1,6 +1,15 @@
-# Where to pitch four songs from Scared of the Dark
+# Editorial and creator outreach for Scared of the Dark
 
-Research checked 18 December 2026. These are proposed contacts. The earlier Cloudy and Alberta Radio submissions are tracked separately. Start with one free live review, one editorial pitch and, if a budget is approved, one creator post.
+## Progress on 18 December 2026
+
+| Free submission | Song | Latest confirmation |
+| --- | --- | --- |
+| Hear Me Out | Accelerate | The form placed it at number 489 in the review queue when submitted. |
+| Synthetic Airwave | Same Ol’ Strangers | The playlist team confirmed receipt by email. |
+| Kol Cambridge | Fight | The song suggestion form confirmed receipt. |
+| EQ Music | Same Ol’ Strangers | The editorial pitch was sent with direct listening links and the campaign image. |
+
+Ureal also contacted 20 TikTok creators through their business contacts or Instagram to ask about making a video with a track. Their TikTok accounts showed 27,000 to 17.1 million followers. Creator replies, editorial selections and bookings are pending. Campaign spend for this round was $0. The earlier Cloudy and Alberta Radio submissions are tracked separately.
 
 ## Danny and Boris · Hear Me Out · “Accelerate”
 
@@ -27,6 +36,14 @@ The curators accept human and AI-assisted recordings. Use “Pitch Spotify track
 ## Creators who offer to use an artist’s sound
 
 These are listed package prices. The listings describe the creative service. Ask about acceptance of an AI-assisted recording, use of the official sound, and any fee for reusing the post on Ureal’s own channels before booking.
+
+The following view counts are the approximate median of each creator’s ten most recent unpinned TikTok posts on 18 December. TikTok rounds the public counts. The sample measures historical views on that account. Instagram Story views require separate figures from the creator.
+
+| TikTok account | Followers | Median views | Public price per TikTok |
+| --- | ---: | ---: | ---: |
+| [James Maximoff](https://www.tiktok.com/@jamesmaximoff) | 51,400 | 29,750 | [$60](https://collabstr.com/jamesmaximoff) |
+| [Angela Bologna](https://www.tiktok.com/@angelabologna) | 217,900 | 21,350 | [$150](https://collabstr.com/angelabologna) |
+| [KIKIverse](https://www.tiktok.com/@kikiverse39) | 1.3 million | 15,350 | [$350](https://collabstr.com/kikiverse) |
 
 | Creator | Listed offer | Proposed brief |
 | --- | --- | --- |
