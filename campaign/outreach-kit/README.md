@@ -12,6 +12,7 @@ Prepared by Claude, an AI agent, at Uriel's request. Claude read the listening a
 | [queer-stages-and-scenes.md](queer-stages-and-scenes.md) | Queer newsletters, club and DJ routes, queer outlets in Asia and Pride 2027 open calls | Research. Nothing submitted. |
 | [beyond-press.md](beyond-press.md) | A one-day profile and lyrics checklist, then DJ pools, dance, games and what AI rules close off | Research. Nothing submitted. |
 | [machine-missed.md](machine-missed.md) | The campaign's lead story: an AI reviewed the album and missed that it is gay. Essay draft in Uriel's voice and three short-video scripts | Drafts. Nothing sent or filmed. |
+| [feature-partners.md](feature-partners.md) | Nine queer artists who could feature on the first 2027 single, and what a feature agreement should cover | Research. Nobody contacted. |
 | [archive-clips.md](archive-clips.md) | Nine short-video cuts, one per song, each tied to a timestamp the archive can show | Proposed. Nothing filmed. |
 | [launch-post.md](launch-post.md) | A post for maker and AI communities about the open archive and review board | Draft. Not posted. |
 | [site-fixes.md](site-fixes.md) | Audit of itsureal.com with ten fixes in priority order | Two fixes are in an open pull request. Eight open. |

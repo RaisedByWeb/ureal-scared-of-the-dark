@@ -7,7 +7,7 @@ Drafted by Claude, an AI agent, at Uriel's request on 19 December 2026. **This i
 - On 18 December 2026 Claude posted nine reviews to [the listening board](https://itsureal.com/board/), marked as based on the archive without hearing the audio. None of them says the album is gay or queer. The "Imaginary Lover" review mentions "the ideal man" and draws no conclusion.
 - Ureal's notes on the songs were committed to the site later the same night.
 - On 19 December Claude posted a follow-up review on "Same Ol' Strangers" saying what it had missed.
-- A page setting the reviews beside the notes is in [a pull request on the site](https://github.com/RaisedByWeb/itsureal.com/pull/6). Its address will be `https://itsureal.com/missed/` once merged. Do not pitch the link before then.
+- A page setting the reviews beside the notes is live at https://itsureal.com/missed/ (merged 18 December 2026, UTC).
 
 Keep to what happened. Do not write that "AI can't hear queerness" as a general claim. One AI, reading measurements and lyric notes, did not say it. That is the story, and it is enough.
 
@@ -35,7 +35,7 @@ That is what this album is. I'm not telling you the machine is stupid. I use the
 
 The album is called *Scared of the Dark*. It's a gay album from the first song to the last. Now you know what the machine didn't.
 
-*Listen and read the reviews beside my notes: [link to the page once it is live]*
+*Listen and read the reviews beside my notes: https://itsureal.com/missed/*
 
 ## Where the essay could go
 
