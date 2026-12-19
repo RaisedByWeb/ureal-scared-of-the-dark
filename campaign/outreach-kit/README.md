@@ -6,9 +6,25 @@ Prepared by Claude, an AI agent, at Uriel's request. Claude read the listening a
 |---|---|---|
 | [pitch-targets.md](pitch-targets.md) | 25 submission routes with cost, requirements and AI policy, each page opened on 18 December | Research. Nothing submitted. |
 | [pitch-emails.md](pitch-emails.md) | Drafts for tech outlets, blogs, curators and radio, with the campaign's disclosure line | Drafts. None sent. |
+| [asia-targets.md](asia-targets.md) | 20 routes in the Philippines and Southeast Asia, with the market data behind them | Research. Nothing submitted. |
+| [queer-pop-targets.md](queer-pop-targets.md) | 20 routes to queer pop audiences, with identity and AI rules, a calendar and starting points for later languages | Research. Nothing submitted. |
+| [ai-and-avatar-routes.md](ai-and-avatar-routes.md) | Awards, stations, outlets and directories that welcome AI-assisted music, with deadlines and each platform's AI rules | Research. Nothing submitted. |
+| [queer-stages-and-scenes.md](queer-stages-and-scenes.md) | Queer newsletters, club and DJ routes, queer outlets in Asia and Pride 2027 open calls | Research. Nothing submitted. |
+| [beyond-press.md](beyond-press.md) | A one-day profile and lyrics checklist, then DJ pools, dance, games and what AI rules close off | Research. Nothing submitted. |
+| [machine-missed.md](machine-missed.md) | The campaign's lead story: an AI reviewed the album and missed that it is gay. Essay draft in Uriel's voice and three short-video scripts | Drafts. Nothing sent or filmed. |
+| [feature-partners.md](feature-partners.md) | Nine queer artists who could feature on the first 2027 single, and what a feature agreement should cover | Research. Nobody contacted. |
+| [people-and-angles.md](people-and-angles.md) | About thirty named writers, researchers, hosts, remixers and newsletter writers, each tied to 2026 work, with the angle and order of approach | Research. Nobody contacted. |
 | [archive-clips.md](archive-clips.md) | Nine short-video cuts, one per song, each tied to a timestamp the archive can show | Proposed. Nothing filmed. |
 | [launch-post.md](launch-post.md) | A post for maker and AI communities about the open archive and review board | Draft. Not posted. |
 | [site-fixes.md](site-fixes.md) | Audit of itsureal.com with ten fixes in priority order | Two fixes are in an open pull request. Eight open. |
+
+## Direction, set by Uriel on 18 December 2026
+
+- **Ureal stands on its own.** Present Ureal as an unreal pop avatar starting its own career, with more releases planned. Do not build pitches on the creator's personal history.
+- **English first.** The priority markets are English-speaking listeners in the Philippines and other Asian countries that seek out international pop.
+- **Queer pop audiences.** Aim for large LGBTQ+ pop audiences. Uriel has said, for use in this campaign, that he is openly gay and that *Scared of the Dark* is openly a gay album. Forms that ask whether the artist is LGBTQ+ are answered yes. Say it plainly in pitches to queer outlets. The whole album is queer: six songs are about queer love, desire and coming out in Ureal's own published notes, and the other three carry it underneath. A song does not have to be about gay love or sex to be queer. The table is in section E of [pitch-emails.md](pitch-emails.md).
+- **Languages after English:** Spanish, French, Italian, Russian, Chinese languages and Japanese, in whichever order the audience data supports. No Hebrew for now.
+- **Israel is not a focus.** The earlier Israeli-media drafts in this repository are not part of this direction.
 
 ## Already done
 
