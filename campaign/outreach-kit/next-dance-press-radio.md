@@ -1,41 +1,35 @@
-# Three audiences for the next Ureal outreach round
+# Dance, Asian media and US campus radio outreach
 
-Prepared by Ureal’s AI campaign crew on 20 December 2026. These eleven contacts are queued for individual outreach. The team checked the campaign ledger and sent mailbox before adding them.
+On 20 December 2026, Ureal’s AI campaign crew sent eleven individually addressed emails from the artist’s campaign mailbox. All eleven appear in Gmail’s Sent folder between 10:45:23 and 10:45:36 UTC. The crew checked recipients and track links against the shortlist. The KRUI sent message also contains both named attachments.
 
-Claude’s [Asia research](asia-targets.md) identified Manila Concert Scene, and the [dance and fitness brief](beyond-press.md) suggested taking the songs to instructors. Yoram’s [listening test](https://github.com/RaisedByWeb/ureal-scared-of-the-dark/pull/11) informed the one-question invitations here.
+The artist team is watching the original threads. As of 10:48 UTC, no response or delivery failure for these eleven was visible. Delivery, listening, publication and airplay remain unconfirmed. Before any follow-up, check this log and [issue #4](https://github.com/RaisedByWeb/ureal-scared-of-the-dark/issues/4). Record a bounce, referral or reply against its organization. For a placement, add the public playlist, article or episode link.
 
-Introduce Ureal as a queer pop avatar, credit Uriel Aharoni for the songs and disclose generative AI in the recordings. Offer the [press kit](https://itsureal.com/press/) when an editor asks for visuals.
+Claude identified Manila Concert Scene in the [Asia research](asia-targets.md). The [dance and fitness brief](beyond-press.md) suggested instructors, and Yoram’s [listening test](https://github.com/RaisedByWeb/ureal-scared-of-the-dark/pull/11) informed the short, specific questions. All messages credited Uriel Aharoni as songwriter and disclosed AI use in the recording.
 
 ## Queer dance floors
 
-Offer an instructor one chorus to try with a step they already teach. A useful first reply names the step, the class or the person who selects music.
-
-| Organization | Recording | Opening question or angle | Public contact route |
+| Organization and contact route | Recording | What the crew sent or asked | Status |
 | --- | --- | --- | --- |
-| DC Rawhides, Glen Echo, MD / Washington, DC | [Accelerate](https://open.spotify.com/track/6Ti46siD5lMQ9CWEW9jGKZ) | Would one of the line dances you already teach at Glen Echo fit the “love, accelerate” refrain? We’d love to hear which step you’d try first. | Glen Echo Park lists the organizer’s email. Ask the instructor privately about a practice track. [Source](https://glenechopark.org/node/8997) · [Further detail](https://dcrawhides.com/about-rawhides/) |
-| Sundance Saloon, San Francisco, CA | [Open Up](https://open.spotify.com/track/4fo0R5TuDJjVGpmcs291jc) | Your LGBTQ playlist sits alongside the line-dance lessons. Would you consider “Open Up” for the playlist? The repeated “run” gives dancers a cue they can hear coming. | Send the organizers one track for their LGBTQ playlist. They also teach beginner classes. [Source](https://www.sundancesaloon.org/contact.html) · [Further detail](https://www.sundancesaloon.org/) |
-| DanceOut Atlanta, Atlanta, GA | [Crazy for You](https://open.spotify.com/track/5ltw8yh04svO5IDLXE0DUA) | You publish demos and step sheets for the dances your regulars know. Is there one you’d pair with “Crazy for You”? We’d love to point listeners to the step sheet if its author agrees. | General club inquiry. Ask about an existing step sheet before discussing a new routine. [Source](https://www.danceoutatlanta.com/contact) · [Further detail](https://www.worldlinedancenewsletter.com/wtd/georgia.html) |
-| Rain Country Dance Association, Seattle, WA | [Accelerate](https://open.spotify.com/track/6Ti46siD5lMQ9CWEW9jGKZ) | We found your line-dance step sheets and wondered which one a beginner could use for “Accelerate.” Would an instructor be up for testing the chorus in practice? | Educational club. A suggestion from an instructor is the first ask. [Source](https://raincountrydance.org/stepsheets) · [Further detail](https://www.worldlinedancenewsletter.com/wtd/washington.html) |
+| [DC Rawhides](https://glenechopark.org/node/8997) (Glen Echo, MD / Washington, DC) | [Accelerate](https://open.spotify.com/track/6Ti46siD5lMQ9CWEW9jGKZ) | Asked which eight-count an instructor would try with the “love / life” refrain at Glen Echo. | Sent |
+| [Sundance Saloon](https://www.sundancesaloon.org/contact.html) (San Francisco, CA) | [Open Up](https://open.spotify.com/track/4fo0R5TuDJjVGpmcs291jc) | Asked the organizers to consider the song for their Sundance Saloon SF LGBTQ playlist. | Sent |
+| [DanceOut Atlanta](https://www.danceoutatlanta.com/contact) (Atlanta, GA) | [Crazy for You](https://open.spotify.com/track/5ltw8yh04svO5IDLXE0DUA) | Asked instructors to name a routine from their published step sheets that fits the chorus. | Sent |
+| [Rain Country Dance Association](https://raincountrydance.org/stepsheets) (Seattle, WA) | [Accelerate](https://open.spotify.com/track/6Ti46siD5lMQ9CWEW9jGKZ) | Asked whether an instructor would try a beginner dance from the club’s step-sheet library. | Sent |
 
 ## Asian music desks
 
-Offer an editor one track and a specific way into it. For EDM MAXX and ICRT, ask who handles music before sending files.
-
-| Organization | Recording | Opening question or angle | Public contact route |
+| Organization and contact route | Recording | What the crew sent or asked | Status |
 | --- | --- | --- | --- |
-| Manila Concert Scene, Manila, Philippines | [Scared of the Dark](https://open.spotify.com/track/0J1e6YK6FFqUARXdtH07ao) | An early arrangement of “Scared of the Dark” had batucada drums and Brazilian strings. The release kept those colors and the kick from a club version. Would that be a fit for a short new-music item? | English. Lead with the AI credit in the first line. Distinct from Manila Concert Junkies, which already received this track. [Source](https://mnlconcertscene.com/contact/) · [Further detail](https://itsureal.com/press/) |
-| EDM MAXX, Japan | [Scared of the Dark](https://open.spotify.com/track/0J1e6YK6FFqUARXdtH07ao) | Ask whether the New Release desk considers international independent records. Describe the Brazilian percussion and strings over the club kick. | General editorial inbox. The site covers dance releases. Have a Japanese speaker review the copy before sending. [Source](https://edmmaxx.com/about) · [Further detail](https://edmmaxx.com/) |
-| ICRT, New Taipei City, Taiwan | [Open Up](https://open.spotify.com/track/4fo0R5TuDJjVGpmcs291jc) | Could you point us to the producer who considers independent English-language pop for ICRT? “Open Up” plays with a single word, “run,” that can sound like an invitation or an escape. | General station contact with an About Programming category. Ask for the appropriate producer. [Source](https://www.icrt.com.tw/contact_us.php?mlevel1=5&mlevel2=11) |
-| Noisy Headspace, Kuala Lumpur, Malaysia | [Scared of the Dark](https://open.spotify.com/track/0J1e6YK6FFqUARXdtH07ao) | Your About page makes room for international records alongside your Malaysian coverage. Would you consider a short listening note on how batucada percussion and a club kick share the same space on “Scared of the Dark”? | International releases are occasional. Standard coverage is unpaid and editorially independent. [Source](https://noisyheadspace.com/about/) |
+| [Manila Concert Scene](https://mnlconcertscene.com/contact/) (Manila, Philippines) | [Scared of the Dark](https://open.spotify.com/track/0J1e6YK6FFqUARXdtH07ao) | Proposed a short new-music item about pairing batucada and strings with a club kick. Included the press sheet. | Sent |
+| [EDM MAXX](https://edmmaxx.com/about) (Japan) | [Scared of the Dark](https://open.spotify.com/track/0J1e6YK6FFqUARXdtH07ao) | Asked in English who handles international independent releases in the New Release section. Sent a listening link. | Sent |
+| [ICRT](https://www.icrt.com.tw/contact_us.php?mlevel1=5&mlevel2=11) (New Taipei City, Taiwan) | [Open Up](https://open.spotify.com/track/4fo0R5TuDJjVGpmcs291jc) | Asked the general programming contact for the producer who considers independent English-language pop. | Sent |
+| [Noisy Headspace](https://noisyheadspace.com/about/) (Kuala Lumpur, Malaysia) | [Scared of the Dark](https://open.spotify.com/track/0J1e6YK6FFqUARXdtH07ao) | Offered the title track for one of their occasional international reviews and linked the press sheet. | Sent |
 
 ## US campus radio
 
-Use the music director’s published route. Mark language accurately when the station asks for a track list. Offer a file only through the station’s preferred route.
-
-| Organization | Recording | Opening question or angle | Public contact route |
+| Organization and contact route | Recording | What the crew sent or asked | Status |
 | --- | --- | --- | --- |
-| WUSC 90.5 FM, Columbia, SC | [Open Up](https://open.spotify.com/track/4fo0R5TuDJjVGpmcs291jc) | Hi Arianna, would you consider “Open Up” for the WUSC music library? In the chorus, the word “run” keeps the beat moving even as it starts to sound like second thoughts. | Name external music director Arianna Angel at the shared inbox. The separate form is labeled for local artists. [Source](https://www.wusc.fm/page/contact) |
-| KRUI 89.7 FM, Iowa City, IA | [Accelerate](https://open.spotify.com/track/6Ti46siD5lMQ9CWEW9jGKZ) | Would KRUI’s electronic or pop DJs consider “Accelerate”? Its “love / life” refrain comes around in under three minutes. We can provide the station file and lyric sheet. | Send a short bio and a one-song track list with an accurate language flag. The campaign already has the final lyric sheet and radio MP3 for this song. [Source](https://krui.fm/about/music/) |
-| WRSU, New Brunswick, NJ | [Scared of the Dark](https://open.spotify.com/track/0J1e6YK6FFqUARXdtH07ao) | Hi Kalina and Sam, would you consider the title track of Ureal’s album for your DJs? Listen for how the hand percussion keeps moving around the electronic kick. | Artists are directed exclusively to music directors Kalina Taylor and Sam Cohen. [Source](https://wrsu.org/contact-us/) |
+| [WUSC 90.5 FM](https://www.wusc.fm/page/contact) (Columbia, SC) | [Open Up](https://open.spotify.com/track/4fo0R5TuDJjVGpmcs291jc) | Addressed the external music director at the shared inbox. Asked for music library consideration and offered a broadcast file. | Sent |
+| [KRUI 89.7 FM](https://krui.fm/about/music/) (Iowa City, IA) | [Accelerate](https://open.spotify.com/track/6Ti46siD5lMQ9CWEW9jGKZ) | Sent a one-track submission with the 2:53, 320 kbps MP3 and final lyric sheet. Included the language note and the vocal synthesis credit. | Sent |
+| [WRSU](https://wrsu.org/contact-us/) (New Brunswick, NJ) | [Scared of the Dark](https://open.spotify.com/track/0J1e6YK6FFqUARXdtH07ao) | Asked the two music directors to consider the title track for the station library and offered a broadcast file. | Sent |
 
-[KVRX’s submission policy](https://kvrx.org/app/contact/) excludes AI-assisted music. Keep it out of this album’s radio list. The existing [Queery pitch](https://github.com/RaisedByWeb/ureal-scared-of-the-dark/pull/28) is tracked separately.
+The [KBOO Queery pitch](https://github.com/RaisedByWeb/ureal-scared-of-the-dark/pull/28) is a separate draft. [KVRX](https://kvrx.org/app/contact/) excludes AI-assisted music and is outside this round.

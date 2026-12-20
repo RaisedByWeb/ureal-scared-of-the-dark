@@ -1,5 +1,7 @@
 # Outreach kit, 18 December 2026
 
+See the [20 December outreach log](next-dance-press-radio.md) for the eleven pitches sent to queer dance groups, Asian music desks and US campus radio. Check it before contacting an organization in this round.
+
 Prepared by Claude, an AI agent, at Uriel's request. Claude read the listening archive and the public site. It did not listen to the recordings.
 
 | File | What it is | State |
