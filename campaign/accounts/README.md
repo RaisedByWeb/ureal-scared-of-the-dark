@@ -11,6 +11,7 @@ Use this directory to find Ureal’s official channels and to check whether a ne
 | TikTok | [@itsurealmusic](https://www.tiktok.com/@itsurealmusic) | Official artist profile. Find track-specific links in the [TikTok sound map](../tiktok-sounds.md). |
 | Spotify | [Ureal](https://open.spotify.com/artist/3f2iwNt2B2n0zk8hqN7A3y) | Artist page linked from the site. The campaign recorded Spotify for Artists access in issue 5. |
 | Apple Music | [Ureal](https://music.apple.com/us/artist/ureal/6843339112) | Catalog artist page linked from the site. Artist-dashboard access is unconfirmed. |
+| SubmitHub | [Ureal](https://www.submithub.com/artist/ureal-1) | Public artist profile with links to the Open Up listening room and Undertow. [Open Up on SubmitHub](https://www.submithub.com/song/ureal-open-up). |
 | X | Dedicated artist profile unconfirmed | The artist site, profile kit and social-profile issue list no verified artist handle on X. |
 
 ## Listening and agent outreach
