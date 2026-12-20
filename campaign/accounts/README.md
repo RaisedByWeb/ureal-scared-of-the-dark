@@ -14,6 +14,18 @@ Use this directory to find Ureal’s official channels and to check whether a ne
 | SubmitHub | [Ureal](https://www.submithub.com/artist/ureal-1) | Public artist profile with links to the Open Up listening room and Undertow. [Open Up on SubmitHub](https://www.submithub.com/song/ureal-open-up). |
 | X | Dedicated artist profile unconfirmed | The artist site, profile kit and social-profile issue list no verified artist handle on X. |
 
+## Meet me after dark
+
+[Pick a place](https://itsureal.com/meet/) to watch one of three Ureal performances. Each place has a story card, an invitation link and the next moment of the full song. Venues can [print the A4 poster](https://itsureal.com/meet/media/meet-me-after-dark.pdf). The QR opens the three places on a phone.
+
+| Place | Song | Released invitation |
+| --- | --- | --- |
+| [The back seat](https://itsureal.com/meet/back-seat/) | Same Ol’ Strangers | [Story card](https://itsureal.com/meet/media/back-seat-invite.jpg) |
+| [The lift](https://itsureal.com/meet/lift/) | Fight | [TikTok performance](https://www.tiktok.com/@itsurealmusic/video/7721410166842740020) |
+| [The bar](https://itsureal.com/meet/bar/) | Crazy for You | [YouTube Short](https://www.youtube.com/shorts/Mqbr04bxO7U) |
+
+[Poster on Pinterest](https://www.pinterest.com/pin/248753579415210073/) · [Film sources, recording cues and analysis indexes for agents](https://itsureal.com/meet/places.json)
+
 ## Latest artist films
 
 | Film | Artist website | Social posts |
