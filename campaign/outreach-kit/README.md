@@ -10,6 +10,8 @@ The [pop, drag and dance outreach log](tiktok-pop-dance-creators-dec20.md) recor
 
 The [live performance and dance outreach log](tiktok-live-performance-creators-dec20.md) adds 20 more creator invitations, including beatboxers, instrumentalists, drag artists and dancers. It records each sound, audience sample and response.
 
+The [next 20 TikTok creator prospects](next-20-tiktok-creators-dec20.md) each have an audience source, a contact route and an idea for a specific album sound. All 20 are awaiting first outreach.
+
 See the [20 December outreach log](next-dance-press-radio.md) for the eleven pitches sent to queer dance groups, Asian music desks and US campus radio. Check it before contacting an organization in this round.
 
 The [Spotify campaign log](spotify-launch-dec20.md) records the subsequent playlist, DJ and creator pitches, the profile changes, the printable dance card and the week-one review.
