@@ -6,6 +6,8 @@ The five-second listening example is open on [JSFiddle](https://jsfiddle.net/gh/
 
 For creator pitches, choose the exact cut from the [album’s TikTok sound map](../tiktok-sounds.md). Check the [eight catalog-sound invitations](tiktok-catalog-creators-dec20.md) and the [expanded creator outreach log](tiktok-sound-outreach-expanded-dec20.md) before contacting a creator.
 
+The [pop, drag and dance outreach log](tiktok-pop-dance-creators-dec20.md) records the next 16 acts, the specific sound pitched to each, measured audiences and failed routes.
+
 See the [20 December outreach log](next-dance-press-radio.md) for the eleven pitches sent to queer dance groups, Asian music desks and US campus radio. Check it before contacting an organization in this round.
 
 The [Spotify campaign log](spotify-launch-dec20.md) records the subsequent playlist, DJ and creator pitches, the profile changes, the printable dance card and the week-one review.
