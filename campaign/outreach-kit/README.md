@@ -8,6 +8,8 @@ For creator pitches, choose the exact cut from the [album’s TikTok sound map](
 
 The [pop, drag and dance outreach log](tiktok-pop-dance-creators-dec20.md) records the next 16 acts, the specific sound pitched to each, measured audiences and failed routes.
 
+The [live performance and dance outreach log](tiktok-live-performance-creators-dec20.md) adds 20 more creator invitations, including beatboxers, instrumentalists, drag artists and dancers. It records each sound, audience sample and response.
+
 See the [20 December outreach log](next-dance-press-radio.md) for the eleven pitches sent to queer dance groups, Asian music desks and US campus radio. Check it before contacting an organization in this round.
 
 The [Spotify campaign log](spotify-launch-dec20.md) records the subsequent playlist, DJ and creator pitches, the profile changes, the printable dance card and the week-one review.
