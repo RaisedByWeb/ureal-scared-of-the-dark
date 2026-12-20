@@ -10,15 +10,17 @@ The track titles link to the released recordings on Apple Music for listening an
 | --- | --- | --- | --- | --- |
 | 1 | [Same Ol’ Strangers](https://music.apple.com/us/album/same-ol-strangers/6843430278?i=6843430279) | `QTAJD2687944` | No link verified | [TikTok sound · Ureal](https://www.tiktok.com/music/Same-Ol%E2%80%99-Strangers-7715874282057140276) |
 | 2 | [Imaginary Lover](https://music.apple.com/us/album/imaginary-lover/6843430278?i=6843430280) | `QTAJD2687945` | **Undertow** · [sound](https://www.tiktok.com/music/original-sound-ItsUreal-7720787371167386388) · [video](https://www.tiktok.com/@itsurealmusic/video/7720787300140977426) | Unverified |
-| 3 | [Resurrected](https://music.apple.com/us/album/resurrected/6843430278?i=6843430282) | `QTAJD2687946` | No link verified | Unverified |
+| 3 | [Resurrected](https://music.apple.com/us/album/resurrected/6843430278?i=6843430282) | `QTAJD2687946` | No link verified | [TikTok sound · Ureal](https://www.tiktok.com/music/Resurrected-7715874282057205812) |
 | 4 | [Open Up](https://music.apple.com/us/album/open-up/6843430278?i=6843430283) | `QTAJD2687947` | **The Other Earbud** · [sound](https://www.tiktok.com/music/original-sound-ItsUreal-7721335924759579399) · [video](https://www.tiktok.com/@itsurealmusic/video/7721335860997721396)<br>**Seaside Take** · [sound](https://www.tiktok.com/music/original-sound-ItsUreal-7720791055633681173) · [video](https://www.tiktok.com/@itsurealmusic/video/7720790996195233031) | Unverified |
-| 5 | [Crazy for You](https://music.apple.com/us/album/crazy-for-you/6843430278?i=6843430284) | `QTAJD2687948` | No link verified | Unverified |
+| 5 | [Crazy for You](https://music.apple.com/us/album/crazy-for-you/6843430278?i=6843430284) | `QTAJD2687948` | No link verified | [TikTok sound · Ureal](https://www.tiktok.com/music/Crazy-for-You-7715874282057254964) |
 | 6 | [Drama Queen](https://music.apple.com/us/album/drama-queen/6843430278?i=6843430285) | `QTAJD2687949` | **Red Line, Take A** · [sound](https://www.tiktok.com/music/original-sound-ItsUreal-7720787218428529416) · [video](https://www.tiktok.com/@itsurealmusic/video/7720787132003962113) | Unverified |
 | 7 | [Fight](https://music.apple.com/us/album/fight/6843430278?i=6843430286) | `QTAJD2687950` | No link verified | Unverified |
-| 8 | [Accelerate](https://music.apple.com/us/album/accelerate/6843430278?i=6843430287) | `QTAJD2687951` | No link verified | Unverified |
+| 8 | [Accelerate](https://music.apple.com/us/album/accelerate/6843430278?i=6843430287) | `QTAJD2687951` | No link verified | [TikTok sound · Ureal](https://www.tiktok.com/music/Accelerate-7715874282057041972) |
 | 9 | [Scared of the Dark](https://music.apple.com/us/album/scared-of-the-dark/6843430278?i=6843430288) | `QTAJD2687952` | **Courtyard drums** · [sound](https://www.tiktok.com/music/original-sound-ItsUreal-7720787472914107157) · [video](https://www.tiktok.com/@itsurealmusic/video/7720787363714125057)<br>**Rearview Choir** · [sound](https://www.tiktok.com/music/original-sound-ItsUreal-7720796346298927880) · [video](https://www.tiktok.com/@itsurealmusic/video/7720796239364754689) | Unverified |
 
 ## Verification and updates
+
+On 20 December 2026 the artist shared the catalog links for **Crazy for You**, **Resurrected** and **Accelerate**. Each public TikTok page showed the same song title and Ureal credit as the released Apple Music track. Crazy for You listed [one video by @konstantin8_8](https://www.tiktok.com/@konstantin8_8/video/7715903509987740936). The other two sound pages listed no videos at the time of the check.
 
 On 20 December 2026 the artist shared the catalog link for **Same Ol’ Strangers**. The clean URL opened on TikTok with the song title, artist credit **Ureal**, an “Add to music app” button and no videos listed. The title and artist match the released Apple Music track. The public page did not display an ISRC. Mobile reuse and availability by territory still need confirmation.
 
