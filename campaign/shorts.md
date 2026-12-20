@@ -10,7 +10,7 @@ For TikTok, attach the sound for your chosen cut from the [album sound map](tikt
 
 **Uriel's line.** “I wrote this song for my mother, Hana. We got to sing it on television together. This is how it sounds on my album.”
 
-**Caption.** “Fight”, for Hana. Track seven on *Scared of the Dark*. [Play Fight](https://open.spotify.com/track/1abPXWJ3vxjpblnjD7mFmu) · [Uriel’s account of the song](https://www.urielaharoni.com/en/create/fight-accelerate-avicii-charlotte)
+**Caption.** “Fight”, for Hana. Track seven on *Scared of the Dark*. [Open the TikTok sound](https://www.tiktok.com/music/Fight-7715874282057074740) · [Play Fight](https://open.spotify.com/track/1abPXWJ3vxjpblnjD7mFmu) · [Uriel’s account of the song](https://www.urielaharoni.com/en/create/fight-accelerate-avicii-charlotte)
 
 ### Accelerate · track 8
 
