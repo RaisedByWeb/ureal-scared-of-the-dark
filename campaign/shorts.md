@@ -26,7 +26,7 @@ For TikTok, attach the sound for your chosen cut from the [album sound map](tikt
 
 **On screen.** “Two rooms. Same song. Your turn.”
 
-**Caption.** This is where the album starts. If you make your own answer to the first move, send it to the crew. [Play Same Ol’ Strangers](https://open.spotify.com/track/6x5K4iirP57iN9S50HGCGs)
+**Caption.** This is where the album starts. If you make your own answer to the first move, send it to the crew. [Open the TikTok sound](https://www.tiktok.com/music/Same-Ol%E2%80%99-Strangers-7715874282057140276) · [Play Same Ol’ Strangers](https://open.spotify.com/track/6x5K4iirP57iN9S50HGCGs)
 
 ### Scared of the Dark · track 9
 

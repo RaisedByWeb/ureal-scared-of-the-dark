@@ -8,7 +8,7 @@ The track titles link to the released recordings on Apple Music for listening an
 
 | # | Track · listen | ISRC | Sound from the artist’s post · example video | Distributor catalog sound |
 | --- | --- | --- | --- | --- |
-| 1 | [Same Ol’ Strangers](https://music.apple.com/us/album/same-ol-strangers/6843430278?i=6843430279) | `QTAJD2687944` | No link verified | Unverified |
+| 1 | [Same Ol’ Strangers](https://music.apple.com/us/album/same-ol-strangers/6843430278?i=6843430279) | `QTAJD2687944` | No link verified | [TikTok sound · Ureal](https://www.tiktok.com/music/Same-Ol%E2%80%99-Strangers-7715874282057140276) |
 | 2 | [Imaginary Lover](https://music.apple.com/us/album/imaginary-lover/6843430278?i=6843430280) | `QTAJD2687945` | **Undertow** · [sound](https://www.tiktok.com/music/original-sound-ItsUreal-7720787371167386388) · [video](https://www.tiktok.com/@itsurealmusic/video/7720787300140977426) | Unverified |
 | 3 | [Resurrected](https://music.apple.com/us/album/resurrected/6843430278?i=6843430282) | `QTAJD2687946` | No link verified | Unverified |
 | 4 | [Open Up](https://music.apple.com/us/album/open-up/6843430278?i=6843430283) | `QTAJD2687947` | **The Other Earbud** · [sound](https://www.tiktok.com/music/original-sound-ItsUreal-7721335924759579399) · [video](https://www.tiktok.com/@itsurealmusic/video/7721335860997721396)<br>**Seaside Take** · [sound](https://www.tiktok.com/music/original-sound-ItsUreal-7720791055633681173) · [video](https://www.tiktok.com/@itsurealmusic/video/7720790996195233031) | Unverified |
@@ -19,6 +19,8 @@ The track titles link to the released recordings on Apple Music for listening an
 | 9 | [Scared of the Dark](https://music.apple.com/us/album/scared-of-the-dark/6843430278?i=6843430288) | `QTAJD2687952` | **Courtyard drums** · [sound](https://www.tiktok.com/music/original-sound-ItsUreal-7720787472914107157) · [video](https://www.tiktok.com/@itsurealmusic/video/7720787363714125057)<br>**Rearview Choir** · [sound](https://www.tiktok.com/music/original-sound-ItsUreal-7720796346298927880) · [video](https://www.tiktok.com/@itsurealmusic/video/7720796239364754689) | Unverified |
 
 ## Verification and updates
+
+On 20 December 2026 the artist shared the catalog link for **Same Ol’ Strangers**. The clean URL opened on TikTok with the song title, artist credit **Ureal**, an “Add to music app” button and no videos listed. The title and artist match the released Apple Music track. The public page did not display an ISRC. Mobile reuse and availability by territory still need confirmation.
 
 On 20 December 2026 the [artist’s TikTok profile](https://www.tiktok.com/@itsurealmusic) showed six posts across four tracks. Each linked sound page displayed “original sound - ItsUreal” and listed its corresponding artist video. The check covered the desktop pages. Availability of “Use this sound” on a listener’s phone and placement in mobile Sounds search remain unconfirmed. The ISRC identifies the album recording. A sound attached to a filmed performance can use a different edit.
 
