@@ -20,7 +20,7 @@ Use this directory to find Ureal’s official channels and to check whether a ne
 
 | Place | Song | Released invitation |
 | --- | --- | --- |
-| [The back seat](https://itsureal.com/meet/back-seat/) | Same Ol’ Strangers | [Story card](https://itsureal.com/meet/media/back-seat-invite.jpg) |
+| [The back seat](https://itsureal.com/meet/back-seat/) | Same Ol’ Strangers | [YouTube Short](https://www.youtube.com/shorts/rRBTqCpaO44) · [Story card](https://itsureal.com/meet/media/back-seat-invite.jpg) |
 | [The lift](https://itsureal.com/meet/lift/) | Fight | [TikTok performance](https://www.tiktok.com/@itsurealmusic/video/7721410166842740020) |
 | [The bar](https://itsureal.com/meet/bar/) | Crazy for You | [YouTube Short](https://www.youtube.com/shorts/Mqbr04bxO7U) |
 
@@ -30,6 +30,8 @@ Use this directory to find Ureal’s official channels and to check whether a ne
 
 | Film | Artist website | Social posts |
 | --- | --- | --- |
+| Velodrome · Accelerate | [Listen to Accelerate](https://itsureal.com/r/accelerate/) | [TikTok](https://www.tiktok.com/@itsurealmusic/video/7721414228657114420) · [YouTube Short](https://www.youtube.com/shorts/n4GyrEr8ntM) |
+| Empty Sleeve · Resurrected | [Listen to Resurrected](https://itsureal.com/r/resurrected/) | [TikTok](https://www.tiktok.com/@itsurealmusic/video/7721414467405303092) |
 | After I Leave · Scared of the Dark | [Film and full track](https://itsureal.com/films/after-i-leave/) | [YouTube Short](https://www.youtube.com/shorts/1I-i3QeXfvU) · [TikTok](https://www.tiktok.com/@itsurealmusic/video/7721406609867541812) |
 | Last Booth · Same Ol’ Strangers | [Film and full track](https://itsureal.com/films/last-booth/) | [Pinterest photo strip](https://www.pinterest.com/pin/248753579415209286/) · [YouTube Short](https://www.youtube.com/shorts/On9xk5uurPQ) · [TikTok](https://www.tiktok.com/@itsurealmusic/video/7721388614722080007) |
 | Choose Me · Open Up | [Film and full track](https://itsureal.com/films/choose-me/) | [YouTube Short](https://www.youtube.com/shorts/TIiIWy3A0zk) · [TikTok](https://www.tiktok.com/@itsurealmusic/video/7721388712411614465) |
