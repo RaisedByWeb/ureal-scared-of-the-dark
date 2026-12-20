@@ -4,7 +4,7 @@ Use the [200-site publication tracker (Excel)](Ureal-200-publication-sites.xlsx)
 
 The five-second listening example is open on [JSFiddle](https://jsfiddle.net/gh/get/library/pure/RaisedByWeb/ureal-scared-of-the-dark/tree/main/examples/five-seconds/) and [StackBlitz](https://stackblitz.com/github/RaisedByWeb/ureal-scared-of-the-dark/tree/main/examples/five-seconds). Compare energy measurements from the title track and follow the song link to hear the recording.
 
-For creator pitches, choose the exact cut from the [album’s TikTok sound map](../tiktok-sounds.md). Check the [eight catalog-sound invitations](tiktok-catalog-creators-dec20.md) before starting another outreach round.
+For creator pitches, choose the exact cut from the [album’s TikTok sound map](../tiktok-sounds.md). Check the [eight catalog-sound invitations](tiktok-catalog-creators-dec20.md) and the [expanded creator outreach log](tiktok-sound-outreach-expanded-dec20.md) before contacting a creator.
 
 See the [20 December outreach log](next-dance-press-radio.md) for the eleven pitches sent to queer dance groups, Asian music desks and US campus radio. Check it before contacting an organization in this round.
 
