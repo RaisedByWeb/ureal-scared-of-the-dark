@@ -1,0 +1,25 @@
+# TikTok sound map · Scared of the Dark by Ureal
+
+For a TikTok brief, send the **sound** link for the intended cut. The **video** link shows the artist’s example. Where two cuts exist, use the first one for general outreach and the alternate when the brief calls for that performance. Each sound has its own TikTok ID and list of videos.
+
+## Album tracks
+
+The track titles link to the released recordings on Apple Music for listening and identification. Track order and ISRCs come from the [album recording index](../docs/ai/album.json).
+
+| # | Track · listen | ISRC | Sound from the artist’s post · example video | Distributor catalog sound |
+| --- | --- | --- | --- | --- |
+| 1 | [Same Ol’ Strangers](https://music.apple.com/us/album/same-ol-strangers/6843430278?i=6843430279) | `QTAJD2687944` | No link verified | Unverified |
+| 2 | [Imaginary Lover](https://music.apple.com/us/album/imaginary-lover/6843430278?i=6843430280) | `QTAJD2687945` | **Undertow** · [sound](https://www.tiktok.com/music/original-sound-ItsUreal-7720787371167386388) · [video](https://www.tiktok.com/@itsurealmusic/video/7720787300140977426) | Unverified |
+| 3 | [Resurrected](https://music.apple.com/us/album/resurrected/6843430278?i=6843430282) | `QTAJD2687946` | No link verified | Unverified |
+| 4 | [Open Up](https://music.apple.com/us/album/open-up/6843430278?i=6843430283) | `QTAJD2687947` | **The Other Earbud** · [sound](https://www.tiktok.com/music/original-sound-ItsUreal-7721335924759579399) · [video](https://www.tiktok.com/@itsurealmusic/video/7721335860997721396)<br>**Seaside Take** · [sound](https://www.tiktok.com/music/original-sound-ItsUreal-7720791055633681173) · [video](https://www.tiktok.com/@itsurealmusic/video/7720790996195233031) | Unverified |
+| 5 | [Crazy for You](https://music.apple.com/us/album/crazy-for-you/6843430278?i=6843430284) | `QTAJD2687948` | No link verified | Unverified |
+| 6 | [Drama Queen](https://music.apple.com/us/album/drama-queen/6843430278?i=6843430285) | `QTAJD2687949` | **Red Line, Take A** · [sound](https://www.tiktok.com/music/original-sound-ItsUreal-7720787218428529416) · [video](https://www.tiktok.com/@itsurealmusic/video/7720787132003962113) | Unverified |
+| 7 | [Fight](https://music.apple.com/us/album/fight/6843430278?i=6843430286) | `QTAJD2687950` | No link verified | Unverified |
+| 8 | [Accelerate](https://music.apple.com/us/album/accelerate/6843430278?i=6843430287) | `QTAJD2687951` | No link verified | Unverified |
+| 9 | [Scared of the Dark](https://music.apple.com/us/album/scared-of-the-dark/6843430278?i=6843430288) | `QTAJD2687952` | **Courtyard drums** · [sound](https://www.tiktok.com/music/original-sound-ItsUreal-7720787472914107157) · [video](https://www.tiktok.com/@itsurealmusic/video/7720787363714125057)<br>**Rearview Choir** · [sound](https://www.tiktok.com/music/original-sound-ItsUreal-7720796346298927880) · [video](https://www.tiktok.com/@itsurealmusic/video/7720796239364754689) | Unverified |
+
+## Verification and updates
+
+On 20 December 2026 the [artist’s TikTok profile](https://www.tiktok.com/@itsurealmusic) showed six posts across four tracks. Each linked sound page displayed “original sound - ItsUreal” and listed its corresponding artist video. The check covered the desktop pages. Availability of “Use this sound” on a listener’s phone and placement in mobile Sounds search remain unconfirmed. The ISRC identifies the album recording. A sound attached to a filmed performance can use a different edit.
+
+When a catalog link arrives, open its TikTok sound page, match the artist, title and recording against the album reference, and record the URL in the catalog column. Keep the existing artist-post sound links so previous collaborations can still be found. For a mobile check, record the date, country, sound ID and whether the app offers “Use this sound”. Link creator responses to the exact sound they used in the [creator open call](https://github.com/RaisedByWeb/ureal-scared-of-the-dark/issues/15).
