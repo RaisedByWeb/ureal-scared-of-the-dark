@@ -18,7 +18,7 @@ For TikTok, attach the sound for your chosen cut from the [album sound map](tikt
 
 **On screen.** “One word. How long before your foot starts tapping?”
 
-**Caption.** Try the chorus in headphones. Where did you catch the beat? [Play Accelerate](https://open.spotify.com/track/6Ti46siD5lMQ9CWEW9jGKZ)
+**Caption.** Try the chorus in headphones. Where did you catch the beat? [Open the TikTok sound](https://www.tiktok.com/music/Accelerate-7715874282057041972) · [Play Accelerate](https://open.spotify.com/track/6Ti46siD5lMQ9CWEW9jGKZ)
 
 ### Same Ol’ Strangers · track 1
 
