@@ -4,6 +4,8 @@ For a TikTok brief, send the **sound** link for the intended cut. The **video** 
 
 ## Album tracks
 
+DistroKid support confirmed on December 20, 2026 that it resubmitted all nine tracks to TikTok. It advised checking TikTok Sounds around December 27 and could not provide sound IDs. The catalog column records individually identified links. The resubmission itself does not verify new catalog links or search placement.
+
 The track titles link to the released recordings on Apple Music for listening and identification. Track order and ISRCs come from the [album recording index](../docs/ai/album.json).
 
 | # | Track · listen | ISRC | Sound from the artist’s post · example video | Distributor catalog sound |
