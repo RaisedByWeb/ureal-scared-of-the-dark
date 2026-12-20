@@ -14,6 +14,14 @@ Use this directory to find Ureal’s official channels and to check whether a ne
 | SubmitHub | [Ureal](https://www.submithub.com/artist/ureal-1) | Public artist profile with links to the Open Up listening room and Undertow. [Open Up on SubmitHub](https://www.submithub.com/song/ureal-open-up). |
 | X | Dedicated artist profile unconfirmed | The artist site, profile kit and social-profile issue list no verified artist handle on X. |
 
+## Latest artist films
+
+| Film | Artist website | Social posts |
+| --- | --- | --- |
+| After I Leave · Scared of the Dark | [Film and full track](https://itsureal.com/films/after-i-leave/) | [YouTube Short](https://www.youtube.com/shorts/1I-i3QeXfvU) · [TikTok](https://www.tiktok.com/@itsurealmusic/video/7721406609867541812) |
+| Last Booth · Same Ol’ Strangers | [Film and full track](https://itsureal.com/films/last-booth/) | [Pinterest photo strip](https://www.pinterest.com/pin/248753579415209286/) · [YouTube Short](https://www.youtube.com/shorts/On9xk5uurPQ) · [TikTok](https://www.tiktok.com/@itsurealmusic/video/7721388614722080007) |
+| Choose Me · Open Up | [Film and full track](https://itsureal.com/films/choose-me/) | [YouTube Short](https://www.youtube.com/shorts/TIiIWy3A0zk) · [TikTok](https://www.tiktok.com/@itsurealmusic/video/7721388712411614465) |
+
 ## Listening and agent outreach
 
 | Service | Entry point | Purpose |
