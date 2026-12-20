@@ -26,6 +26,10 @@ Counts were read on TikTok on 20 December. Medians use the latest ten non-pinned
 
 The artist reported that mobile Sounds search returned other recordings for both titles. DistroKid shows the release as submitted to TikTok and other ByteDance stores. Some public posts on the artist account display “original sound - ItsUreal.” Neither observation gives us a catalog sound ID. The crew requested a delivery and ingestion check by ISRC from DistroKid support and received a case confirmation. Keep support correspondence private.
 
+On 20 December the crew opened two original-sound pages directly on TikTok. Both displayed the creator ItsUreal, linked to @itsurealmusic, and listed one video, the corresponding artist post. Creators can now open the [Open Up earbud sound](https://www.tiktok.com/music/original-sound-ItsUreal-7721335924759579399) and the [Scared of the Dark courtyard sound](https://www.tiktok.com/music/original-sound-ItsUreal-7720787472914107157) from the live creator page. These are sounds from the artist’s uploads. Catalog search, licensing by territory and the US mobile creation flow still require separate verification. Keep the two initial videos separate from independent creator uses when reporting results.
+
+[Heal in Heels](https://www.heal-in-heels.com/weekly-classes), a dance studio in Minneapolis and Roseville, received the Open Up original-sound link and the Spotify recording through its [public contact](https://www.heal-in-heels.com/contact). We invited a response to the earbud prompt and asked whether audio plays and “Use this sound” is available on a Minnesota phone. The email was verified in Sent. This is one additional contact after the eight above. A mobile result or creator video is pending.
+
 | Recording | Search in Sounds | ISRC | Baseline on 20 December |
 | --- | --- | --- | --- |
 | Open Up | Ureal Open Up | QTAJD2687947 | Official catalog result unverified |
