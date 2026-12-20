@@ -2,6 +2,9 @@ name: Campaign contribution
 description: Propose a collaboration, translation, community or creative contribution.
 title: "[Contribution] "
 body:
+  - type: markdown
+    attributes:
+      value: "For TikTok contributions, choose the cut from the [album sound map](https://github.com/RaisedByWeb/ureal-scared-of-the-dark/blob/main/campaign/tiktok-sounds.md). Include the sound link when sharing your brief or finished video."
   - type: input
     id: track
     attributes:

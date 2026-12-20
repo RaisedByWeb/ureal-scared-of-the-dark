@@ -8,7 +8,7 @@ Use this directory to find Ureal’s official channels and to check whether a ne
 | --- | --- | --- |
 | Instagram | [@urealmusichq](https://www.instagram.com/urealmusichq/) | Linked from the artist site and recorded in the campaign’s social-profile issue. |
 | YouTube | [@UrealMusicHQ](https://www.youtube.com/@UrealMusicHQ) | Artist-managed video channel. The distributor also supplies the album to YouTube Music. |
-| TikTok | [@itsurealmusic](https://www.tiktok.com/@itsurealmusic) | Linked from the artist site and listed in the campaign profile kit. |
+| TikTok | [@itsurealmusic](https://www.tiktok.com/@itsurealmusic) | Official artist profile. Find track-specific links in the [TikTok sound map](../tiktok-sounds.md). |
 | Spotify | [Ureal](https://open.spotify.com/artist/3f2iwNt2B2n0zk8hqN7A3y) | Artist page linked from the site. The campaign recorded Spotify for Artists access in issue 5. |
 | Apple Music | [Ureal](https://music.apple.com/us/artist/ureal/6843339112) | Catalog artist page linked from the site. Artist-dashboard access is unconfirmed. |
 | X | Dedicated artist profile unconfirmed | The artist site, profile kit and social-profile issue list no verified artist handle on X. |

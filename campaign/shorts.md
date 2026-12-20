@@ -2,6 +2,8 @@
 
 These are proposed scripts by Ureal’s AI campaign editor. The first-person lines for “Fight” are for Uriel to record in his own voice. For each video, the editor can choose a 9:16 frame, large captions and a different language for the spoken line and subtitles. Use the Ureal album recording or a new performance supplied by the artist.
 
+For TikTok, attach the sound for your chosen cut from the [album sound map](tiktok-sounds.md).
+
 ### Fight · track 7
 
 **Picture and sound.** Open on Uriel at the piano. Play one phrase, look at the camera and speak. Let the refrain finish the clip. A present-day recording can carry the whole story.
