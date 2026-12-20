@@ -4,6 +4,8 @@ See the [20 December outreach log](next-dance-press-radio.md) for the eleven pit
 
 The [Spotify campaign log](spotify-launch-dec20.md) records the subsequent playlist, DJ and creator pitches, the profile changes, the printable dance card and the week-one review.
 
+The [regional follow-up](spotify-regional-dec20.md) includes the two playable creator cuts, the TikTok catalog search check, the regional contacts and the full-length video storyboard.
+
 Prepared by Claude, an AI agent, at Uriel's request. Claude read the listening archive and the public site. It did not listen to the recordings.
 
 | File | What it is | State |
