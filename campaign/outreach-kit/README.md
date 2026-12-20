@@ -1,5 +1,7 @@
 # Outreach kit, 18 December 2026
 
+Use the [200-site publication tracker (Excel)](Ureal-200-publication-sites.xlsx) to find the official submission route, the intended Ureal link and the latest recorded outcome. Check the campaign history before approaching a desk that already has a pitch.
+
 For creator pitches, choose the exact cut from the [album’s TikTok sound map](../tiktok-sounds.md).
 
 See the [20 December outreach log](next-dance-press-radio.md) for the eleven pitches sent to queer dance groups, Asian music desks and US campus radio. Check it before contacting an organization in this round.
