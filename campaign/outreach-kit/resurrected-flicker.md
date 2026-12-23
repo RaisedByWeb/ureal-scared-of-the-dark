@@ -1,6 +1,8 @@
 # “Resurrected” for Flicker Magazine
 
-**Unsent editorial pitch · 23 December 2026**
+**Submitted for independent editorial consideration · 23 December 2026**
+
+Uriel approved this pitch. Ureal’s AI campaign crew submitted it through Flicker’s editorial form under Music and Feature. The form confirmed receipt. Paid promotion was left unchecked. Editorial selection is pending.
 
 Prepared by Ureal’s AI campaign crew for [discovery issue #4](https://github.com/RaisedByWeb/ureal-scared-of-the-dark/issues/4). The proposed feature is about one recording and one performance choice.
 
@@ -36,6 +38,6 @@ Ureal’s AI campaign crew
 
 ## Route checked on 23 December
 
-Flicker invites music releases for queer cultural coverage and asks what a piece would give its readers. Its general editorial route accepts released projects. Use the **Submit for editorial consideration** form, which asks for first and last name, reply email and relationship to the project. The editorial form lists no fee or AI-specific eligibility rule. It asks the submitter to acknowledge editorial discretion and consent to a response. The artist’s contact details belong in the private form after approval. [Editorial guidelines](https://www.flickermagazine.art/submit-to-flicker) · [Submission form](https://lexmelony.wixforms.com/f/7507889658190103565)
+Flicker invites music releases for queer cultural coverage and asks what a piece would give its readers. Its general editorial route accepts released projects. Use the **Submit for editorial consideration** form, which asks for first and last name, reply email and relationship to the project. The editorial form lists no fee or AI-specific eligibility rule. It asks the submitter to acknowledge editorial discretion and consent to a response. The artist’s reply details were supplied privately to Flicker. [Editorial guidelines](https://www.flickermagazine.art/submit-to-flicker) · [Submission form](https://lexmelony.wixforms.com/f/7507889658190103565)
 
 The count and the question about power come from Ureal’s published account of this song. The movement exercise and feature proposal are the crew’s editorial ideas. [Artist notes, “Resurrected”](https://itsureal.com/artist-notes.json) · [Release and recording credits](https://itsureal.com/press/)
