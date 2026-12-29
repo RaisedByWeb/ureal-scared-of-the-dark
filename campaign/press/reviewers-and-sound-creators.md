@@ -50,19 +50,19 @@ Ureal verified 24 TikTok follower counts for this round. Recent views were visib
 
 They review AI music live on TikTok. The free queue accepts direct Spotify, Apple Music and YouTube links. Use the link to the whole song in the form. For the conversation on air, the first repeated hook begins around 0:43. [Show](https://sunogenie.com/home) · [Free submission](https://sunogenie.com/submit) · [Recording on Spotify](https://open.spotify.com/track/6Ti46siD5lMQ9CWEW9jGKZ) · [Listen from 0:43](https://www.youtube.com/watch?v=hVEYt_cQilg&t=43s)
 
-> I wrote “Accelerate” and used AI in the production. The lead vocal is synthesized from my own singing voice. The beat holds steady under the refrain. Does the repetition make the song feel faster to you?
+> In “Accelerate”, the beat holds steady under the refrain. Does the repetition make the song feel faster to you?
 
 ## Mandy Rogers · EQ Music · “Same Ol’ Strangers”
 
-Mandy edits EQ’s pop coverage. Its editorial desk asks for a streaming link, a photo and a reason to listen. Send one artist image from the campaign kit and identify its AI-assisted artwork. The contact page lists no submission fee or AI eligibility rule. EQ’s remit includes emerging electronic pop. [Mandy’s recent writing](https://eqmusicblog.com/author/mandygrams/) · [Editorial contact](https://eqmusicblog.com/about-us/contact-us/) · [Listen from 0:57](https://www.youtube.com/watch?v=5RKn8Z79Gok&t=57s)
+Mandy edits EQ’s pop coverage. Its editorial desk asks for a streaming link, a photo and a reason to listen. Send one artist image from the campaign kit. The contact page lists no submission fee or AI eligibility rule. EQ’s remit includes emerging electronic pop. [Mandy’s recent writing](https://eqmusicblog.com/author/mandygrams/) · [Editorial contact](https://eqmusicblog.com/about-us/contact-us/) · [Listen from 0:57](https://www.youtube.com/watch?v=5RKn8Z79Gok&t=57s)
 
-> Hi Mandy, Ureal opens his album with a dance-floor refrain about being alone. At 0:57 it sounds like the line a whole room might sing back. Would “Same Ol’ Strangers” interest you for your emerging-pop coverage? Uriel Aharoni wrote it, and the distributor flags the album recordings for generative AI. [Spotify](https://open.spotify.com/track/6x5K4iirP57iN9S50HGCGs)
+> Hi Mandy, Ureal opens his album with a dance-floor refrain about being alone. At 0:57 it sounds like the line a whole room might sing back. Would “Same Ol’ Strangers” interest you for your emerging-pop coverage? Words and music by Uriel Aharoni. [Spotify](https://open.spotify.com/track/6x5K4iirP57iN9S50HGCGs)
 
 ## DJ Antithesis · Kol Cambridge · “Fight”
 
 The English-language podcast covers Israeli music. Choose “Suggest a song” in the host’s form. It asks for the artist, track and a sentence about why. The form lists no fee or AI eligibility rule. [Show](https://kolcambridge.com/about/) · [Song suggestion form](https://kolcambridge.com/contact/)
 
-> In 2015 Uriel Aharoni and his family sang “Fight” on Israeli television. He had written it for his mother, Hana. Eleven years later he released a new recording as Ureal. Would you play the album version and introduce it with the story behind the piano original? The distributor flags the album recordings for generative AI. [2015 performance](https://www.mako.co.il/mako-vod-keshet/the-next-star-s3/shorts/Video-b4de2f3e2b6b151006.htm) · [Album version](https://music.apple.com/us/album/fight/6843430278?i=6843430286)
+> In 2015 Uriel Aharoni and his family sang “Fight” on Israeli television. He had written it for his mother, Hana. Eleven years later he released a new recording as Ureal. Would you play the album version and introduce it with the story behind the piano original? [2015 performance](https://www.mako.co.il/mako-vod-keshet/the-next-star-s3/shorts/Video-b4de2f3e2b6b151006.htm) · [Album version](https://music.apple.com/us/album/fight/6843430278?i=6843430286)
 
 ## Synthetic Airwave · Spotify playlists · “Same Ol’ Strangers”
 
@@ -70,7 +70,7 @@ The curators accept human and AI-assisted recordings. Use “Pitch Spotify track
 
 ## Creators who offer to use an artist’s sound
 
-These are listed package prices. The listings describe the creative service. Ask about acceptance of an AI-assisted recording, use of the official sound, and any fee for reusing the post on Ureal’s own channels before booking.
+These are listed package prices. The listings describe the creative service. Ask about use of the official sound and any fee for reusing the post on Ureal’s own channels before booking.
 
 The following view counts are the approximate median of each creator’s ten most recent unpinned TikTok posts on 18 December. TikTok rounds the public counts. The sample measures historical views on that account. Instagram Story views require separate figures from the creator.
 
@@ -88,6 +88,6 @@ The following view counts are the approximate median of each creator’s ten mos
 
 **Message for James**
 
-> Hi James, your pop-culture edits gave me an idea for “Drama Queen” by Ureal. The accusation lands eight seconds in. Would you play both sides of a very minor argument and save the reveal for the last beat? I’d love your take on it. The album recording is flagged for generative AI. Would the $60 posted edit include the official song sound and a tag for @ItsUrealMusic? [Hear the cue](https://www.youtube.com/watch?v=5pM72U4C_ME&t=8s)
+> Hi James, your pop-culture edits gave me an idea for “Drama Queen” by Ureal. The accusation lands eight seconds in. Would you play both sides of a very minor argument and save the reveal for the last beat? I’d love your take on it. Would the $60 posted edit include the official song sound and a tag for @ItsUrealMusic? [Hear the cue](https://www.youtube.com/watch?v=5pM72U4C_ME&t=8s)
 
 For a first paid test, try James’s one-post offer and record the post URL and the sound’s use count before publication. After seven days, compare new videos by other creators using that sound and saves of that track on Spotify with the prior week. Keep the paid post out of the count of independent uses. Treat any movement in Spotify saves as an indication to investigate alongside the other campaign activity.
