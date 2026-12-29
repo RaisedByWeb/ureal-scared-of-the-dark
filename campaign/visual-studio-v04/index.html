@@ -1,0 +1,456 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Motion & sound · Ureal</title>
+    <style>
+      * {
+        box-sizing: border-box;
+      }
+      html {
+        color-scheme: dark;
+        scroll-behavior: smooth;
+      }
+      body {
+        background: #131215;
+        color: #f7efe5;
+        margin: 0;
+        font:
+          16px/1.55 -apple-system,
+          BlinkMacSystemFont,
+          Arial,
+          sans-serif;
+      }
+      main {
+        max-width: 1180px;
+        margin: auto;
+        padding: 0 clamp(18px, 4vw, 58px) 5rem;
+      }
+      header {
+        border-bottom: 1px solid #4b4043;
+        padding: 38px 0 27px;
+      }
+      nav,
+      .links {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px 17px;
+        align-items: center;
+      }
+      nav {
+        margin-top: 1.2rem;
+      }
+      a {
+        color: #ffbcad;
+        text-underline-offset: 3px;
+      }
+      a:focus-visible,
+      summary:focus-visible {
+        outline: 3px solid #fff5c1;
+        outline-offset: 3px;
+      }
+      h1,
+      h2,
+      h3,
+      p,
+      figure {
+        margin: 0;
+      }
+      h1,
+      h2,
+      h3 {
+        line-height: 1.12;
+        text-wrap: balance;
+      }
+      h1 {
+        font:
+          500 clamp(2.8rem, 7vw, 6.1rem)/0.99 Georgia,
+          serif;
+        letter-spacing: -0.05em;
+      }
+      h2 {
+        font-size: clamp(1.65rem, 3.5vw, 2.4rem);
+        margin: 3rem 0 1rem;
+      }
+      h3 {
+        font-size: 1.22rem;
+      }
+      header p {
+        color: #d7c8c4;
+        margin-top: 0.8rem;
+      }
+      .films,
+      .gifs,
+      .sounds {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: clamp(14px, 2vw, 25px);
+      }
+      .gifs {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+      }
+      .sounds {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+      article,
+      figure,
+      .route {
+        min-width: 0;
+      }
+      video,
+      img {
+        width: 100%;
+        display: block;
+        background: #090809;
+        object-fit: cover;
+      }
+      video {
+        aspect-ratio: 9/16;
+      }
+      img {
+        aspect-ratio: 1/1;
+      }
+      figure figcaption,
+      article h3 {
+        margin-top: 12px;
+      }
+      .sub,
+      .links,
+      .meta {
+        font-size: 0.9rem;
+      }
+      .meta,
+      .sub {
+        color: #d0c1bc;
+      }
+      .meta {
+        margin: 0.45rem 0;
+      }
+      .links {
+        margin-top: 0.75rem;
+      }
+      .links a {
+        font-weight: 600;
+      }
+      audio {
+        width: 100%;
+        margin-top: 10px;
+      }
+      .sound,
+      .route {
+        padding: 1rem 0;
+        border-top: 1px solid #59464a;
+      }
+      .sound p,
+      .route p {
+        margin-top: 0.5rem;
+      }
+      .route {
+        max-width: 780px;
+      }
+      .route ol {
+        padding-inline-start: 1.4rem;
+      }
+      .route li {
+        padding-inline-start: 0.15rem;
+        margin: 0.75rem 0;
+      }
+      .sound h3 {
+        margin: 0;
+      }
+      .seed {
+        display: grid;
+        grid-template-columns: minmax(130px, 220px) minmax(0, 500px);
+        gap: 1.5rem;
+        align-items: center;
+      }
+      .seed p {
+        margin: 0.65rem 0;
+      }
+      footer {
+        margin-top: 3rem;
+        color: #ccbbb5;
+        border-top: 1px solid #56454a;
+        padding-top: 1rem;
+      }
+      bdi,
+      time {
+        white-space: nowrap;
+      }
+      section {
+        scroll-margin-top: 1rem;
+      }
+      details {
+        margin-top: 0.75rem;
+      }
+      summary {
+        cursor: pointer;
+        color: #ffbcad;
+      }
+      details p {
+        margin-top: 0.5rem;
+      }
+      body[dir="rtl"] h1 {
+        direction: ltr;
+        text-align: right;
+      }
+      body[dir="rtl"] h2 {
+        letter-spacing: -0.025em;
+      }
+      @media (max-width: 740px) {
+        .gifs {
+          grid-template-columns: repeat(2, minmax(0, 1fr));
+        }
+        .films {
+          grid-template-columns: repeat(3, minmax(0, 1fr));
+          gap: 10px;
+        }
+        .films h3 {
+          font-size: 1rem;
+        }
+      }
+      @media (max-width: 580px) {
+        .films,
+        .sounds {
+          grid-template-columns: 1fr;
+        }
+        .films {
+          gap: 30px;
+        }
+        .films article {
+          display: grid;
+          grid-template-columns: minmax(122px, 0.9fr) minmax(0, 1.1fr);
+          gap: 12px;
+          align-items: center;
+        }
+        .films article h3 {
+          margin-top: 0;
+        }
+        .seed {
+          grid-template-columns: minmax(100px, 0.75fr) minmax(0, 1.25fr);
+          gap: 12px;
+        }
+        main {
+          padding-bottom: 2rem;
+        }
+        .links {
+          gap: 6px 12px;
+        }
+        header {
+          padding-top: 24px;
+        }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        html {
+          scroll-behavior: auto;
+        }
+      }
+    </style>
+  </head>
+  <body dir="ltr">
+    <main>
+      <header>
+        <h1>Motion &amp; sound</h1>
+        <p>Ureal · Scared of the Dark</p>
+        <nav>
+          <a href="#films">Silent films</a><a href="#gifs">GIFs</a
+          ><a href="#tiktok">TikTok guide</a>
+        </nav>
+      </header>
+      <section id="films">
+        <h2>Silent films</h2>
+        <div class="films">
+          <article>
+            <video
+              controls
+              playsinline
+              preload="metadata"
+              aria-label="Ureal and his partner exchange a look over a red record, intercut with a turntable needle."
+              src="Silent/A-Playback-Silent.mp4#t=0.04"
+            ></video>
+            <div>
+              <h3>Playback</h3>
+              <p class="meta">Scared of the Dark · 10s</p>
+              <p>The line repeats as the two men smile at each other.</p>
+              <p class="meta">
+                Picture cue 4.50s<br />Album 1:25.20–1:35.20<br />ISRC QTAJD2687952
+              </p>
+              <div class="links">
+                <a download href="Silent/A-Playback-Silent.mp4">Download silent film</a>
+              </div>
+              <details>
+                <summary>Creator prompt &amp; caption</summary>
+                <p>
+                  Choose two shots of the same place. Change one detail when the vocal line repeats.
+                </p>
+                <p>“The same line lands differently the second time. What changed for you?”</p>
+              </details>
+            </div>
+          </article>
+          <article>
+            <video
+              controls
+              playsinline
+              preload="metadata"
+              aria-label="A red reflection breaks into ripples on black water. The two men laugh at the surface."
+              src="Silent/B-Surface-Tension-Silent.mp4#t=0.04"
+            ></video>
+            <div>
+              <h3>Surface Tension</h3>
+              <p class="meta">Open Up · 9s</p>
+              <p>The droplet touches the red reflection as the bass comes in.</p>
+              <p class="meta">
+                Picture cue 3.75s<br />Album 1:03.74–1:12.74<br />ISRC QTAJD2687947
+              </p>
+              <div class="links">
+                <a download href="Silent/B-Surface-Tension-Silent.mp4">Download silent film</a>
+              </div>
+              <details>
+                <summary>Creator prompt &amp; caption</summary>
+                <p>
+                  For the video edit, cut from a still surface to a moving reflection when the bass
+                  lands. For the shorter title hook, open a door or curtain on the repeated title.
+                </p>
+                <p>“One drop changes the whole surface. Open Up, by Ureal.”</p>
+              </details>
+            </div>
+          </article>
+          <article>
+            <video
+              controls
+              playsinline
+              preload="metadata"
+              aria-label="Black loafers cross a red light on a club floor, intercut with Ureal turning toward his dance partner."
+              src="Silent/C-Cross-the-Line-Silent.mp4#t=0.04"
+            ></video>
+            <div>
+              <h3>Cross the Line</h3>
+              <p class="meta">Accelerate · 11s</p>
+              <p>The vocal turns over as the two dancers turn together.</p>
+              <p class="meta">
+                Picture cue 5.00s<br />Album 0:43.27–0:54.27<br />ISRC QTAJD2687951
+              </p>
+              <div class="links">
+                <a download href="Silent/C-Cross-the-Line-Silent.mp4">Download silent film</a>
+              </div>
+              <details>
+                <summary>Creator prompt &amp; caption</summary>
+                <p>
+                  Tape a line on the floor. Film a close-up, a wide shot and the step across. Cut to
+                  the next view on the repeated word.
+                </p>
+                <p>“One red line. Show me your step on Accelerate.”</p>
+              </details>
+            </div>
+          </article>
+        </div>
+      </section>
+      <section id="gifs">
+        <h2>GIF loops</h2>
+        <div class="gifs">
+          <figure>
+            <a href="GIF/A-Playback.gif"
+              ><img
+                loading="lazy"
+                src="GIF/A-Playback.gif"
+                alt="The needle rides a translucent red record."
+            /></a>
+            <figcaption><bdi>Playback</bdi></figcaption>
+          </figure>
+          <figure>
+            <a href="GIF/B-Surface-Tension.gif"
+              ><img
+                loading="lazy"
+                src="GIF/B-Surface-Tension.gif"
+                alt="A droplet disturbs a red line across black water."
+            /></a>
+            <figcaption><bdi>Surface Tension</bdi></figcaption>
+          </figure>
+          <figure>
+            <a href="GIF/C-Cross-the-Line.gif"
+              ><img
+                loading="lazy"
+                src="GIF/C-Cross-the-Line.gif"
+                alt="A loafer crosses a red line on the dark dance floor."
+            /></a>
+            <figcaption><bdi>Cross the Line</bdi></figcaption>
+          </figure>
+          <figure>
+            <a href="GIF/D-The-Second-Smile.gif"
+              ><img
+                loading="lazy"
+                src="GIF/D-The-Second-Smile.gif"
+                alt="Ureal breaks into a smile over the red record."
+            /></a>
+            <figcaption><bdi>The Second Smile</bdi></figcaption>
+          </figure>
+        </div>
+      </section>
+      <section id="tiktok">
+        <h2>TikTok guide</h2>
+        <section class="route">
+          <h3>Pair an edit with an album song</h3>
+          <ol>
+            <li>
+              In the TikTok app, search Ureal and the exact song title. Select Sounds, listen and
+              check the artist. Copy the matching sound-page link using Share. All three matches
+              still need verification in the app.
+              <a
+                href="https://support.distrokid.com/hc/en-us/articles/39407064501267-Finding-a-Link-to-Your-TikTok-Sound"
+                >Find a sound page</a
+              >.
+            </li>
+            <li>
+              Choose the matching silent MP4 below and add the verified library sound in the TikTok
+              editor. Trim it until the audible event lands on the picture cue. The master timecodes
+              below refer to the album recordings. The available in-app preview can start elsewhere.
+              <a
+                href="https://support.distrokid.com/hc/en-us/articles/4404084813331-Why-Can-t-I-Use-My-Sound-on-TikTok"
+                >Use the distributed recording</a
+              >.
+            </li>
+            <li>
+              If the available preview omits the cue, choose a visible movement and recut to an
+              audible beat inside it. If the recording is missing altogether, the artist can check
+              whether the release was delivered to TikTok through DistroKid.
+              <a
+                href="https://support.distrokid.com/hc/en-us/articles/360035074473-Distributing-Your-Songs-to-TikTok"
+                >Check the distribution destination</a
+              >.
+            </li>
+            <li>
+              Preview once with sound on and check that the cue and song credit agree. Turn on the
+              AI-generated content label for these realistic generated visuals before publishing.
+              <a
+                href="https://newsroom.tiktok.com/new-labels-for-disclosing-ai-generated-content?lang=en"
+                >TikTok’s labeling guidance</a
+              >.
+            </li>
+          </ol>
+        </section>
+        <section class="route">
+          <h3>Make a reusable original effect</h3>
+          <ol>
+            <li>
+              Record a short sound you made, such as a needle click, a drop or a footstep. Leave a
+              breath between events. Cut a vertical video so each visual change lands on one of the
+              sounds. Export a single MP4 with the effect in its audio track.
+            </li>
+            <li>
+              The artist can audition that MP4 in a TikTok draft with its own audio. If the artist
+              later publishes it for reuse, open the sound name on the post, check the sound page
+              and copy its Share link. Test the reuse button from a creator account before
+              circulating the link.
+              <a
+                href="https://support.distrokid.com/hc/en-us/articles/360058416093-Claiming-Your-Song-on-TikTok-if-it-is-Used-as-an-Original-Sound"
+                >Locate the original-sound page</a
+              >.
+            </li>
+          </ol>
+        </section>
+      </section>
+      <footer>Ureal · Scared of the Dark</footer>
+    </main>
+  </body>
+</html>
