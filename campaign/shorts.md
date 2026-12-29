@@ -1,6 +1,6 @@
 # Four shorts for Scared of the Dark
 
-These are proposed scripts by Ureal’s AI campaign editor. The first-person lines for “Fight” are for Uriel to record in his own voice. For each video, the editor can choose a 9:16 frame, large captions and a different language for the spoken line and subtitles. Use the Ureal album recording or a new performance supplied by the artist.
+These are proposed scripts for Ureal. The first-person lines for “Fight” are for Uriel to record in his own voice. For each video, the editor can choose a 9:16 frame, large captions and a different language for the spoken line and subtitles. Use the Ureal album recording or a new performance supplied by the artist.
 
 For TikTok, attach the sound for your chosen cut from the [album sound map](tiktok-sounds.md).
 

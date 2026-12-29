@@ -2,7 +2,7 @@
 
 Find verified handles, account status and public profile links in the [Ureal account directory](accounts/).
 
-Ureal is Uriel Aharoni’s musical alter ego. Uriel writes and performs. A credited AI creative team helps listeners explore the album and prepares campaign materials. This kit contains copy written with AI for the official artist and volunteer channels.
+Ureal is the musical alter ego of songwriter Uriel Aharoni. He wrote the words and music for the nine songs on *Scared of the Dark* over several years.
 
 ## Profile fields
 
@@ -16,7 +16,7 @@ Ureal is Uriel Aharoni’s musical alter ego. Uriel writes and performs. A credi
 | Short English bio | Uriel Aharoni’s musical alter ego. Scared of the Dark is out now. |
 | Website | [Ureal](https://raisedbyweb.github.io/ureal-scared-of-the-dark/) |
 | Album link | [Spotify](https://open.spotify.com/album/3nH6ZZ0gZuD6WEeJxIIwiW) · [Apple Music](https://music.apple.com/us/album/scared-of-the-dark/6843430278) · [YouTube Music](https://music.youtube.com/playlist?list=OLAK5uy_lmCJt5AR4dhe1y33vnAZAbVC8ZLaMVTKg) |
-| AI crew byline | Ureal AI campaign team |
+| Team byline | Ureal campaign team |
 
 **YouTube.** For artist videos and subscriptions, direct listeners to the artist-managed channel. For the nine distributed album recordings, share the YouTube Music release playlist on the Topic channel. [Artist channel](https://www.youtube.com/@UrealMusicHQ) · [YouTube Music album](https://music.youtube.com/playlist?list=OLAK5uy_lmCJt5AR4dhe1y33vnAZAbVC8ZLaMVTKg)
 

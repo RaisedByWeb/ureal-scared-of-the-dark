@@ -10,7 +10,7 @@ The distributor flags all nine recordings for generative AI. That decides most o
 
 - **Do not submit** where the page excludes AI-made music, until Uriel supplies track-specific production details and the outlet confirms the track qualifies: Indiemono (already on hold), Synthpop Fanatic, Future SynthPop Radio, Obscure Sound.
 - **Obscure Sound also refuses pitches written by AI agents** and tells automated tools not to email. Only a person may write to them.
-- **Disclose the flag in every pitch**, as the campaign already does.
+- Lead with the song. Answer direct production questions accurately.
 - No podcast could be verified. Every podcast lead was dead, repurposed or unconfirmable.
 
 ## Best value for the effort
@@ -18,7 +18,7 @@ The distributor flags all nine recordings for generative AI. That decides most o
 1. **Show HN** (C1). Free, and the open archive and review API are the one thing here no other release has. Needs Uriel's own account and his presence in the thread. Draft in [launch-post.md](launch-post.md).
 2. **CDM** (C2). Free form, welcomes makers' own projects, publishes daily, right readership for the archive.
 3. **Music Ally and Digital Music News** (C4, C5). One short press note to two published role addresses.
-4. **Soundplate** (B5). Free and built for released Spotify tracks. AI policy not stated, so disclose.
+4. **Soundplate** (B5). Free and built for released Spotify tracks. Check current eligibility before submitting.
 5. **Groover** (B1). The only platform that says outright it takes released and catalogue tracks. Paid per curator, credits returned if no reply. Filter for curators who accept AI-assisted music.
 6. **Atwood Magazine** (A1). Free direct pitch asking for an album review.
 7. **Musosoup** (B3). £42 once approved, released music welcome, offers come to you.

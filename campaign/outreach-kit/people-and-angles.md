@@ -54,7 +54,7 @@ Pitch with care: Shawn Reynaldo, First Floor. Electronic-music readership and sc
 | # | Person | 2026 work | Route | Angle |
 |---|---|---|---|---|
 | C1 | Kenney Fitzpatrick, OUT LOUD radio show and podcast, Canada | Artist episodes on 30 September and 1 December 2026 (V) | [Submission form](https://curatedbyq.com/media/submit-music/) (V). MP3 or WAV, lyric sheet, artwork, clean version. Asks about AI in vocals, lyrics and music. | The best-fitting route found. One form feeds radio, podcast, playlists and a chart. Lead with "Same Ol' Strangers" and offer an interview. |
-| C2 | Dee Jamie, Queery, KBOO 90.7 Portland | "Queer in Review", 19 December 2026 (V) | Show address on the [programme page](https://kboo.fm/program/queery) (V) | Plays self-released queer pop. One streaming link, AI disclosure in the first line. |
+| C2 | Dee Jamie, Queery, KBOO 90.7 Portland | "Queer in Review", 19 December 2026 (V) | Show address on the [programme page](https://kboo.fm/program/queery) (V) | Plays self-released queer pop. One streaming link and a personal opening line. |
 | C3 | Jo, Loud & Queer, Fresh FM, New Zealand | Episodes in November and December (V, year inferred) | Show address on [loudandqueer.nz](https://loudandqueer.nz/) (V) | Plays international queer new music. Lead with "Same Ol' Strangers". |
 | C4 | Jack Blaylock, Pop Palace podcast | 2026 interviews (NV) | Address on [pop-palace.net](https://pop-palace.net/) (V) | An interview about writing "Imaginary Lover" first in a woman's voice. |
 | C5 | DJ Louie XIV, Pop Pantheon | Year-end episodes, December 2026 (V) | None published | Takes no submissions. Reach only through A2, who produces the show. |
@@ -67,7 +67,7 @@ Thin. Only one publishes a remix-enquiry route. No Philippine or Southeast Asian
 | # | Person | 2026 work | Route | Angle |
 |---|---|---|---|---|
 | D1 | Division 4, producer and DJ, Sydney | Track on Swishcraft's Pride 2026 compilation (V) | Remix-enquiry address in the bio on [Mixcloud](https://www.mixcloud.com/division-4/) (V) | A paid remix enquiry with stems and tempo stated. House and nu-disco suit 130 BPM. |
-| D2 | Matt Consola, Swishcraft Music, USA | Authors each 2026 release post (V) | `info@swishcraftmusic.com` (V) | One label pitch can reach its remixers, including Ranny, Giuseppe D., Tommy Marcus (Paris, with residencies in Asia) and Twisted Dee. Offer stems. Disclose the synthesized vocal. |
+| D2 | Matt Consola, Swishcraft Music, USA | Authors each 2026 release post (V) | `info@swishcraftmusic.com` (V) | One label pitch can reach its remixers, including Ranny, Giuseppe D., Tommy Marcus (Paris, with residencies in Asia) and Twisted Dee. Offer stems. |
 | D7 | sister maple, producer, London | Remix on a self-released rave-pop package, 1 May 2026 (V) | Bandcamp contact form (V) | Remixes indie acts. A remix could not be released on Bandcamp, which does not accept AI-generated music. |
 
 ## E. Newsletter writers and creators

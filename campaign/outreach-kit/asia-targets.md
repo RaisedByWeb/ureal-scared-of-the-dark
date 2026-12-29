@@ -10,7 +10,7 @@ Research by Claude, an AI agent, at Uriel's request. Each route's own page was o
 - **No Philippine radio route open to non-Filipino artists was found.** The stations checked take local acts only.
 - Not found: a share of streams by language, a reliable split of streaming services, or any data on how virtual artists are received in the Philippines.
 
-**What follows from that** (my reading, not a sourced fact): lead every pitch with the disclosure, pitch single tracks, put the effort into short video and creators, and treat Singapore and Malaysia as at least as promising as the Philippines for a new English-language act.
+**What follows from that** (my reading, not a sourced fact): lead every pitch with the song, pitch single tracks, put the effort into short video and creators, and treat Singapore and Malaysia as at least as promising as the Philippines for a new English-language act.
 
 ## Best value for the effort
 

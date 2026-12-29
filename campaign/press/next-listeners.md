@@ -8,7 +8,7 @@ Cloudy On The Other Side interviews independent pop artists and has featured Can
 >
 > I saw your interview with Candice Dianna about life after The Voice. Uriel Aharoni’s song “Fight” also has a life on both sides of a television performance. He wrote it for his mother, Hana, recorded it on piano and played it to her repeatedly. His family later sang it on Israeli television. In December 2026 he released a new recording as Ureal, track seven on his album *Scared of the Dark*.
 >
-> Would you be interested in an interview about what changed between those two recordings? The distributor flags the album recordings for generative AI. We’d be glad to hear whether that fits your editorial policy.
+> Would you be interested in an interview about what changed between those two recordings?
 >
 > [Hear “Fight” on Spotify](https://open.spotify.com/track/1abPXWJ3vxjpblnjD7mFmu) · [Watch the 2015 performance](https://www.mako.co.il/mako-vod-keshet/the-next-star-s3/shorts/Video-b4de2f3e2b6b151006.htm)
 >

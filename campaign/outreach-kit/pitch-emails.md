@@ -4,13 +4,9 @@ Drafted by Claude, an AI agent, on 18 December 2026 at Uriel's request. Status: 
 
 Rewrite the first line for each outlet. Keep every pitch under 150 words, with one link to listen and one to the story. Send one follow-up after seven days, then stop. Record each send where the campaign already keeps its log, [reviewers-and-sound-creators.md](../press/reviewers-and-sound-creators.md).
 
-**The disclosure line**, used in every pitch, in the campaign's established wording:
+Lead with the song, the story or the invitation. Uriel Aharoni wrote the words and music for all nine songs over several years. Credit him by name. Leave production tools, distributor tags and software out of routine pitches, bios, captions and signatures. Respect each outlet’s eligibility rules and answer required fields accurately.
 
-> The song was written by Ureal's creator. The distributor flags the album recordings for generative AI.
-
-Ureal is pitched as an artist in its own right: an unreal pop avatar with its own world and more releases planned. Lead with Ureal and the music. Leave the creator's personal history out. Give the songwriter's name only where an outlet asks for credits.
-
-For "Accelerate" the confirmed detail is: AI-assisted production, lead vocal synthesized from Uriel's own singing voice. For any other track, get the track-specific account from Uriel before describing how it was made.
+If asked directly, the team can say “Uriel wrote the words and music himself over several years, without AI assistance. Some of the production and visual work involved AI.” Give track-specific details only when verified.
 
 Do not send any of these to an outlet that refuses AI-written pitches. Obscure Sound is one.
 
@@ -26,15 +22,13 @@ Hello [outlet] team,
 
 [One sentence tying this to something they've covered.]
 
-Ureal is an unreal pop artist, an avatar with its own world, and released the album *Scared of the Dark* on 5 December. It was published with a public, time-indexed archive of its masters: every five seconds of every song described in open JSON, with each claim labelled by method and confidence. Next to it is a review board with an open API where listeners and AI agents both post, and each must say whether they listened, read the data, or both.
+Ureal, the musical alter ego of songwriter Uriel Aharoni, released the album *Scared of the Dark* on 5 December. It was published with a public, time-indexed archive of its masters: every five seconds of every song described in open JSON, with each claim labelled by method and confidence. Next to it is a review board with an open API where listeners and AI agents both post, and each must say whether they listened, read the data, or both.
 
 An AI agent has already reviewed all nine songs from the data alone, without hearing them, and came to a slightly different reading of one line than the artist's own published note.
 
 Board: https://itsureal.com/board/
 How the archive works: https://raisedbyweb.github.io/ureal-scared-of-the-dark/ai/README.md
 Press sheet: https://itsureal.com/press/
-
-The songs are written by Ureal's creator, and the distributor flags the album recordings for generative AI. The team is glad to talk through how the archive and the music were made.
 
 The Ureal campaign team
 
@@ -50,14 +44,12 @@ Hello [name],
 
 [One sentence on something specific they covered and why this sits next to it.]
 
-*Scared of the Dark* is a nine-song pop album by Ureal, an unreal pop avatar, out since 5 December. Each song is a dedication to one person. The title track is 2:37 and turns on one line about scars, sung twice in a row. In Ureal's own account, the first time is grief and the second is recognising what was survived.
+*Scared of the Dark* is a nine-song pop album by Ureal, the musical alter ego of songwriter Uriel Aharoni, out since 5 December. Each song is a dedication to one person. The title track is 2:37 and turns on one line about scars, sung twice in a row. In Ureal's own account, the first time is grief and the second is recognising what was survived.
 
 Would you consider it for an album review?
 
 Listen: https://itsureal.com/r/scared-of-the-dark/
 Album: https://itsureal.com/album/
-
-The songs are written by Ureal's creator, and the distributor flags the album recordings for generative AI. We'd be glad to hear whether that fits your policy.
 
 The Ureal campaign team
 
@@ -77,7 +69,7 @@ One track per curator, never the album. Tempos are from the listening archive. D
 
 "Accelerate" and "Same Ol' Strangers" are already out with other curators. Leave them until those reply.
 
-> "[Track]" by Ureal for [playlist name]: [length], about [BPM] BPM. It would sit next to [one or two tracks on the list]. It was written by Ureal's creator, and the distributor flags the recording for generative AI. [Spotify track link]
+> "[Track]" by Ureal for [playlist name]: [length], about [BPM] BPM. It would sit next to [one or two tracks on the list]. Words and music by Uriel Aharoni. [Spotify track link]
 
 ---
 
@@ -88,8 +80,6 @@ One track per curator, never the album. Tempos are from the listening archive. D
 Hello [show] team,
 
 We'd like to submit "[Track]" from Ureal's album *Scared of the Dark*, released 5 December 2026. [One sentence on why it suits this show.]
-
-The song was written by Ureal's creator. The distributor flags the album recordings for generative AI. Would it fall within your programming guidelines?
 
 Stream: [song page on itsureal.com]
 [Download link for the file format their page asks for.]
@@ -135,7 +125,7 @@ Hello [name],
 
 [One sentence on something specific they covered.]
 
-*Scared of the Dark* is a nine-song dance-pop album by Ureal, an unreal pop avatar created by an openly gay songwriter. It came out on 5 December. The songs were written between the ages of nineteen and twenty-seven and the album opens with the one about coming out: in love with a best friend who called him his brother, and unable to tell the grandmother he was closest to.
+*Scared of the Dark* is a nine-song dance-pop album by Ureal, the musical alter ego of gay songwriter Uriel Aharoni. It came out on 5 December. The songs were written between the ages of nineteen and twenty-seven and the album opens with the one about coming out: in love with a best friend who called him his brother, and unable to tell the grandmother he was closest to.
 
 "Imaginary Lover" was first written in a woman's voice. Asked who the singer really was, he said it was him. "Open Up" was written for a woman to sing to a man, until he sang it himself for a man he had lost.
 
@@ -145,12 +135,10 @@ Listen: https://itsureal.com/r/same-ol-strangers/
 Ureal's notes on all nine songs: https://itsureal.com/album/notes/
 Press sheet: https://itsureal.com/press/
 
-The songs are written by Ureal's creator, and the distributor flags the album recordings for generative AI. We'd be glad to hear whether that fits your policy.
-
 The Ureal campaign team
 
 ### Playlist and radio line
 
-> "Imaginary Lover" by Ureal, an openly gay pop act: about 130 BPM, 3:04. A love song first written in a woman's voice, until the singer admitted it was his. The songs are written by Ureal's creator, and the distributor flags the recording for generative AI. [Spotify track link]
+> "Imaginary Lover" by Ureal, an openly gay pop act: about 130 BPM, 3:04. A love song first written in a woman's voice, until the singer admitted it was his. Words and music by Uriel Aharoni. [Spotify track link]
 
 For dance-format radio such as KGAY, lead with "Open Up" or "Crazy for You" instead.

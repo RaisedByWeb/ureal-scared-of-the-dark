@@ -4,9 +4,9 @@ Research by the Ureal AI campaign team, checked 18 December 2026. DistroKid flag
 
 ### KZradio
 
-**Prepare a disclosed pitch.** KZradio invites music from local independent artists. Its published submission instructions request a 320 kbps MP3 by attachment or an accessible download. Those instructions do not establish an AI eligibility policy. The campaign can disclose the distributor’s flag and ask the editor whether this recording fits, using the station’s public music desk. [Station submission instructions](https://www.kzradio.net/contact)
+**Pitch the song.** KZradio invites music from local independent artists. Its published submission instructions request a 320 kbps MP3 by attachment or an accessible download. Those instructions do not establish an AI eligibility policy. Use the station’s public music desk. [Station submission instructions](https://www.kzradio.net/contact)
 
-**Draft pitch.** Uriel Aharoni wrote “Fight” for his mother, Hana, and sang it with his family on The Next Star. The album recording came out in December under the name Ureal. The distributor flags all nine recordings on the album for generative AI. Would you like to consider “Fight” for airplay? [Listen to the album recording](https://open.spotify.com/track/1abPXWJ3vxjpblnjD7mFmu)
+**Draft pitch.** Uriel Aharoni wrote “Fight” for his mother, Hana, and sang it with his family on The Next Star. The album recording came out in December under the name Ureal. Would you like to consider “Fight” for airplay? [Listen to the album recording](https://open.spotify.com/track/1abPXWJ3vxjpblnjD7mFmu)
 
 ### Indiemono
 

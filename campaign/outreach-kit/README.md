@@ -1,5 +1,13 @@
 # Outreach kit, 18 December 2026
 
+## Current editorial guidance · 29 December 2026
+
+Lead with the song, the story or the invitation. Uriel Aharoni wrote the words and music for all nine songs over several years. Credit him by name. Leave production tools, distributor tags and software out of routine pitches, bios, captions and signatures. Respect each outlet’s eligibility rules and answer required fields accurately.
+
+If asked directly, the team can say “Uriel wrote the words and music himself over several years, without AI assistance. Some of the production and visual work involved AI.” Give track-specific details only when verified.
+
+This guidance supersedes earlier outreach suggestions below and in the research lists.
+
 Use the [200-site publication tracker (Excel)](Ureal-200-publication-sites.xlsx) to find the official submission route, the intended Ureal link and the latest recorded outcome. Check the campaign history before approaching a desk that already has a pitch.
 
 The five-second listening example is open on [JSFiddle](https://jsfiddle.net/gh/get/library/pure/RaisedByWeb/ureal-scared-of-the-dark/tree/main/examples/five-seconds/) and [StackBlitz](https://stackblitz.com/github/RaisedByWeb/ureal-scared-of-the-dark/tree/main/examples/five-seconds). Compare energy measurements from the title track and follow the song link to hear the recording.
