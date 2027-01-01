@@ -13,3 +13,5 @@ Research by the Ureal AI campaign team, checked 18 December 2026. DistroKid flag
 **Hold.** The curator excludes AI-generated music and says it curates human-made music only. All nine album recordings carry the distributor’s AI flag. Keep “Accelerate” out of the submission queue unless Uriel supplies track-specific production details and the curator confirms that the recording qualifies under its policy. The route is free for eligible released songs. [Eligibility FAQ](https://indiemono.com/music-submit/) · [Album recording](https://open.spotify.com/track/6Ti46siD5lMQ9CWEW9jGKZ)
 
 Five further routes, their submission requirements, and the current AI-policy checks are in the [discovery scout’s shortlist](discovery-scout.md).
+
+[Creator outreach plan](creator-outreach.md) · Nine external prospects and three community experiments, with draft pitches and eligibility checks.
